@@ -70,7 +70,8 @@ public class MainActivity extends Activity {
     private static final String SEARCH_SUFFIX = "&kl=tw-zh";
     private static final int[] TEXT_ZOOMS = {100, 112, 125, 140};
     private static final long ROOT_BACK_INTERVAL_MS = 2200L;
-    private static final long OK_LONG_PRESS_MS = 700L;
+    private static final long OK_LONG_PRESS_MS = 550L;
+    private static final long DPAD_REPEAT_INTERVAL_MS = 95L;
     private static final String JS_BACK = "(function(){try{return !!(window.__tvBack&&window.__tvBack());}catch(e){return false;}})()";
     private static final String TAG = "XhsTv";
 
@@ -102,12 +103,15 @@ public class MainActivity extends Activity {
     private Button fontButton;
     private Button layoutButton;
     private Button soundButton;
+    private Button autoNextButton;
     private View customView;
     private WebChromeClient.CustomViewCallback customViewCallback;
     private ValueCallback<Uri[]> filePathCallback;
     private int textZoom = 112;
     private boolean tvFullMode = true;
     private boolean soundEnabled = true;
+    private boolean autoNextEnabled = true;
+    private long lastDpadRepeatAt = 0L;
     private int detectedWebViewMajor = -1;
     private String tvScriptCache;
     private String tvCssCache;
@@ -593,6 +597,7 @@ public class MainActivity extends Activity {
         detectedWebViewMajor = detectWebViewMajor(settings);
         SharedPreferences prefs = getSharedPreferences("tv", MODE_PRIVATE);
         soundEnabled = prefs.getBoolean("soundEnabled", true);
+        autoNextEnabled = prefs.getBoolean("autoNextEnabled", true);
         // 首次更新至 v1.3.0「TV 全版」時，強制切回桌面版 UA 與滿版無側欄模式，並忽略舊手機頁狀態。
         if (!prefs.getBoolean("tvFullEditionV130", false)) {
             tvFullMode = true;
@@ -1295,20 +1300,27 @@ public class MainActivity extends Activity {
                 toggleSoundMode();
             }
         });
+        autoNextButton = menuButton("自動連播", new Runnable() {
+            @Override
+            public void run() {
+                toggleAutoNextMode();
+            }
+        });
+        addMenuRow(soundButton, autoNextButton);
+
         Button connectionButton = menuButton("連線狀態", new Runnable() {
             @Override
             public void run() {
                 showConnectionStatus();
             }
         });
-        addMenuRow(soundButton, connectionButton);
         Button exitButton = menuButton("離開", new Runnable() {
             @Override
             public void run() {
                 finish();
             }
         });
-        addMenuRow(exitButton, null);
+        addMenuRow(connectionButton, exitButton);
 
         refreshMenuLabels();
         return scrollView;
@@ -1386,6 +1398,9 @@ public class MainActivity extends Activity {
         if (soundButton != null) {
             soundButton.setText("聲音：" + (soundEnabled ? "開啟" : "靜音") + "（按 OK 切換）");
         }
+        if (autoNextButton != null) {
+            autoNextButton.setText("連播：" + (autoNextEnabled ? "自動下一篇" : "單篇循環") + "（按 OK 切換）");
+        }
     }
 
     private void showMenu() {
@@ -1452,6 +1467,13 @@ public class MainActivity extends Activity {
         evalJs("window.__tvSetSound ? __tvSetSound(" + soundEnabled + ", false) : (window.__tvToggleMute && __tvToggleMute())");
     }
 
+    private void toggleAutoNextMode() {
+        autoNextEnabled = !autoNextEnabled;
+        getSharedPreferences("tv", MODE_PRIVATE).edit().putBoolean("autoNextEnabled", autoNextEnabled).apply();
+        refreshMenuLabels();
+        evalJs("window.__tvSetAutoNext && __tvSetAutoNext(" + autoNextEnabled + ", false)");
+    }
+
     private void toggleLayoutMode() {
         tvFullMode = !tvFullMode;
         getSharedPreferences("tv", MODE_PRIVATE).edit().putBoolean("tvFullMode", tvFullMode).apply();
@@ -1479,6 +1501,7 @@ public class MainActivity extends Activity {
                 + "Android：" + Build.VERSION.RELEASE + "（API " + Build.VERSION.SDK_INT + "）\n"
                 + "WebView：" + webViewVersionName() + "\n"
                 + "版面模式：" + mode + "\n"
+                + "影片連播：" + (autoNextEnabled ? "自動下一篇" : "單篇循環") + "\n"
                 + "字體大小：" + textZoomLabel() + "（" + textZoom + "%）\n\n"
                 + "可瀏覽站方當下公開的內容；部分筆記、影片或留言可能要求登入。按讚、收藏、留言、追蹤、發佈仍需要登入小紅書。";
         new AlertDialog.Builder(this)
@@ -1500,6 +1523,7 @@ public class MainActivity extends Activity {
                 + "長按上／下鍵：快速捲頁\n"
                 + "播放／暫停鍵：控制影片\n"
                 + "全螢幕影片時，左右鍵快退／快進 10 秒\n"
+                + "影片自動播放／連播：開啟影片筆記會自動有聲起播；預設播完自動連播下一篇，可在 選單 →「連播」改為單篇循環\n"
                 + "影片沒聲音：App 會自動把網站預設的靜音音量調回；也可用 選單 →「聲音開關」切換\n\n"
                 + "公開內容瀏覽：\n"
                 + "• 可瀏覽站方當下公開的首頁、筆記與影片；部分內容、留言或搜尋可能要求登入，以網頁提示為準。\n"
@@ -1729,6 +1753,21 @@ public class MainActivity extends Activity {
         public void onSoundChanged(final boolean enabled) {
             soundEnabled = enabled;
             getSharedPreferences("tv", MODE_PRIVATE).edit().putBoolean("soundEnabled", enabled).apply();
+            runOnUiThread(new Runnable() {
+                @Override
+                public void run() {
+                    if (!isFinishing()) {
+                        refreshMenuLabels();
+                    }
+                }
+            });
+        }
+
+        /** tv.js 切換連播模式後同步偏好設定與選單文字。 */
+        @JavascriptInterface
+        public void onAutoNextChanged(final boolean enabled) {
+            autoNextEnabled = enabled;
+            getSharedPreferences("tv", MODE_PRIVATE).edit().putBoolean("autoNextEnabled", enabled).apply();
             runOnUiThread(new Runnable() {
                 @Override
                 public void run() {
@@ -1984,7 +2023,12 @@ public class MainActivity extends Activity {
                     onBackPressed();
                 }
                 return true;
-            case KeyEvent.KEYCODE_DPAD_UP:
+            case KeyEvent.KEYCODE_DPAD_UP: {
+                long nowUp = SystemClock.uptimeMillis();
+                if (repeat > 0 && nowUp - lastDpadRepeatAt < DPAD_REPEAT_INTERVAL_MS) {
+                    return true;
+                }
+                lastDpadRepeatAt = nowUp;
                 if (repeat >= 10) {
                     if (repeat % 5 == 0) {
                         evalJs("window.__tvScroll && __tvScroll(-1,0.5)");
@@ -1993,7 +2037,13 @@ public class MainActivity extends Activity {
                 }
                 evalJs("window.__tvMove && __tvMove('up')");
                 return true;
-            case KeyEvent.KEYCODE_DPAD_DOWN:
+            }
+            case KeyEvent.KEYCODE_DPAD_DOWN: {
+                long nowDown = SystemClock.uptimeMillis();
+                if (repeat > 0 && nowDown - lastDpadRepeatAt < DPAD_REPEAT_INTERVAL_MS) {
+                    return true;
+                }
+                lastDpadRepeatAt = nowDown;
                 if (repeat >= 10) {
                     if (repeat % 5 == 0) {
                         evalJs("window.__tvScroll && __tvScroll(1,0.5)");
@@ -2002,12 +2052,25 @@ public class MainActivity extends Activity {
                 }
                 evalJs("window.__tvMove && __tvMove('down')");
                 return true;
-            case KeyEvent.KEYCODE_DPAD_LEFT:
+            }
+            case KeyEvent.KEYCODE_DPAD_LEFT: {
+                long nowLeft = SystemClock.uptimeMillis();
+                if (repeat > 0 && nowLeft - lastDpadRepeatAt < DPAD_REPEAT_INTERVAL_MS) {
+                    return true;
+                }
+                lastDpadRepeatAt = nowLeft;
                 evalJs("window.__tvMove && __tvMove('left')");
                 return true;
-            case KeyEvent.KEYCODE_DPAD_RIGHT:
+            }
+            case KeyEvent.KEYCODE_DPAD_RIGHT: {
+                long nowRight = SystemClock.uptimeMillis();
+                if (repeat > 0 && nowRight - lastDpadRepeatAt < DPAD_REPEAT_INTERVAL_MS) {
+                    return true;
+                }
+                lastDpadRepeatAt = nowRight;
                 evalJs("window.__tvMove && __tvMove('right')");
                 return true;
+            }
             case KeyEvent.KEYCODE_DPAD_CENTER:
             case KeyEvent.KEYCODE_ENTER:
             case KeyEvent.KEYCODE_NUMPAD_ENTER:
@@ -2098,14 +2161,17 @@ public class MainActivity extends Activity {
                     if (reinit) {
                         evalJs(loadTvLayoutScript(tvFullMode)
                                 + "window.__tvSoundEnabled=" + soundEnabled
+                                + ";window.__tvAutoNext=" + autoNextEnabled
                                 + ";if(window.__tvSetSound)__tvSetSound(" + soundEnabled
+                                + ",true);if(window.__tvSetAutoNext)__tvSetAutoNext(" + autoNextEnabled
                                 + ",true);if(window.__tvInit)__tvInit(true);");
                     }
                     return;
                 }
                 String script = loadTvScript();
                 if (script != null) {
-                    evalJs("window.__tvSoundEnabled=" + soundEnabled + ";\n"
+                    evalJs("window.__tvSoundEnabled=" + soundEnabled
+                            + ";window.__tvAutoNext=" + autoNextEnabled + ";\n"
                             + loadTvLayoutScript(tvFullMode) + script);
                 }
             }

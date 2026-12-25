@@ -523,6 +523,108 @@ class TvNavigationTests(unittest.TestCase):
             "none",
         )
 
+    def test_video_note_autoplays_with_sound_and_respects_manual_pause(self):
+        css = (Path(__file__).resolve().parents[1] / "assets" / "tv.css").read_text(encoding="utf-8")
+        self.page.set_content("""
+            <style>body{margin:0}</style>
+            <div class="note-detail-mask">
+                <div class="note-container">
+                    <div class="media-container">
+                        <video id="vid" src="https://example.invalid/demo.mp4" loop style="width:100%;height:100%"></video>
+                    </div>
+                    <div class="interaction-container"></div>
+                </div>
+            </div>
+        """)
+        self.page.evaluate("""() => {
+            const v = document.getElementById('vid');
+            let paused = true;
+            Object.defineProperty(v, 'paused', { get: () => paused });
+            v.volume = 0;
+            v.muted = true;
+            window.playCalls = 0;
+            window.pauseCalls = 0;
+            v.play = () => { paused = false; window.playCalls++; return Promise.resolve(); };
+            v.pause = () => { paused = true; window.pauseCalls++; };
+            document.documentElement.classList.add('__tv-desktop-layout', '__tv-fullscreen-layout');
+        }""")
+        self.page.add_style_tag(content=css)
+        self.page.evaluate(SCRIPT)
+        self.page.evaluate("() => window.__tvInit(true)")
+
+        state = self.page.evaluate("""() => {
+            const v = document.getElementById('vid');
+            return { playCalls: window.playCalls, paused: v.paused, muted: v.muted, volume: v.volume, loop: v.loop };
+        }""")
+        self.assertEqual(state, {"playCalls": 1, "paused": False, "muted": False, "volume": 1, "loop": False})
+
+        # 按 OK 手動暫停後，即使重跑 __tvInit 或觸發 canplay 也不強行續播
+        self.page.evaluate("() => window.__tvClick()")
+        self.page.evaluate("""() => {
+            window.__tvInit(true);
+            document.getElementById('vid').dispatchEvent(new Event('canplay'));
+        }""")
+        after_pause = self.page.evaluate("""() => ({
+            playCalls: window.playCalls,
+            pauseCalls: window.pauseCalls,
+            paused: document.getElementById('vid').paused,
+        })""")
+        self.assertEqual(after_pause, {"playCalls": 1, "pauseCalls": 1, "paused": True})
+
+    def test_video_ended_auto_advances_to_next_note_and_toggle_disables_it(self):
+        css = (Path(__file__).resolve().parents[1] / "assets" / "tv.css").read_text(encoding="utf-8")
+        self.page.set_content("""
+            <style>body{margin:0}</style>
+            <div id="mfContainer">
+                <div id="exploreFeeds" class="feeds-container">
+                    <section class="note-item"><a id="card0" class="cover" href="/zh/discovery/item/note0">0</a></section>
+                    <section class="note-item"><a id="card1" class="cover" href="/zh/discovery/item/note1">1</a></section>
+                    <section class="note-item"><a id="card2" class="cover" href="/zh/discovery/item/note2">2</a></section>
+                </div>
+            </div>
+            <div class="note-detail-mask">
+                <div class="note-container">
+                    <div class="media-container">
+                        <video id="vid" src="https://example.invalid/demo.mp4" loop style="width:100%;height:100%"></video>
+                    </div>
+                    <div class="interaction-container"></div>
+                </div>
+            </div>
+        """)
+        self.page.evaluate("""() => {
+            window.clickedCards = [];
+            for (const id of ['card0', 'card1', 'card2']) {
+                document.getElementById(id).addEventListener('click', ev => {
+                    ev.preventDefault();
+                    window.clickedCards.push(id);
+                });
+            }
+            const v = document.getElementById('vid');
+            let paused = false;
+            Object.defineProperty(v, 'paused', { get: () => paused });
+            v.play = () => { paused = false; return Promise.resolve(); };
+            v.pause = () => { paused = true; };
+            document.documentElement.classList.add('__tv-desktop-layout', '__tv-fullscreen-layout');
+        }""")
+        self.page.add_style_tag(content=css)
+        self.page.evaluate(SCRIPT)
+        self.page.evaluate("() => window.__tvInit(true)")
+
+        # 筆記開啟時底層 #mfContainer 隱藏繪製（節省電視 GPU），但播完仍可觸發下一篇點擊
+        bg_vis = self.page.locator("#mfContainer").evaluate("el => getComputedStyle(el).visibility")
+        self.assertEqual(bg_vis, "hidden")
+
+        self.page.evaluate("() => document.getElementById('vid').dispatchEvent(new Event('ended'))")
+        self.assertEqual(self.page.evaluate("() => window.clickedCards"), ["card0"])
+        self.page.evaluate("() => document.getElementById('vid').dispatchEvent(new Event('ended'))")
+        self.assertEqual(self.page.evaluate("() => window.clickedCards"), ["card0", "card1"])
+
+        # 切換為單篇循環後，video.loop 變為 True 且 ended 不再自動換篇
+        self.page.evaluate("() => window.__tvSetAutoNext(false, true)")
+        self.assertTrue(self.page.evaluate("() => document.getElementById('vid').loop"))
+        self.page.evaluate("() => document.getElementById('vid').dispatchEvent(new Event('ended'))")
+        self.assertEqual(self.page.evaluate("() => window.clickedCards"), ["card0", "card1"])
+
 
 if __name__ == "__main__":
     unittest.main()

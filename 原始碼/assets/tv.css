@@ -274,12 +274,8 @@ html.__tv-desktop-layout .__tv-focus {
     box-shadow: 0 0 0 7px #ff2442 !important;
 }
 
-/* Chrome < 105 fallback and modern :has() rule kept separate */
+/* 僅用 JS 維護的 .__tv-focus-card 維持層級，移除高成本 :has() 父層選擇器 */
 html.__tv-desktop-layout #exploreFeeds .note-item.__tv-focus-card {
-    z-index: 2;
-}
-
-html.__tv-desktop-layout #exploreFeeds .note-item:has(.__tv-focus) {
     z-index: 2;
 }
 
@@ -365,12 +361,21 @@ html.__tv-desktop-layout.__tv-fullscreen-layout .feeds-container > section.note-
     width: 100% !important;
     margin: 0 !important;
     overflow: visible !important;
+    contain: layout style;
 }
 
 html.__tv-desktop-layout.__tv-fullscreen-layout #exploreFeeds > section.note-item a.cover,
 html.__tv-desktop-layout.__tv-fullscreen-layout .feeds-container > section.note-item a.cover {
     width: 100% !important;
     max-height: 360px !important;
+}
+
+/* 筆記全螢幕劇院開啟時停止繪製底層瀑布流與頂欄，保留 DOM 供上下鍵切換下一篇 */
+html.__tv-desktop-layout.__tv-fullscreen-layout.__tv-note-open #mfContainer,
+html.__tv-desktop-layout.__tv-fullscreen-layout.__tv-note-open .header-container,
+html.__tv-desktop-layout.__tv-fullscreen-layout.__tv-note-open #__tv_header_actions {
+    visibility: hidden !important;
+    pointer-events: none !important;
 }
 
 /* 100% 滿版筆記劇院檢視（預設關閉評論區，媒體獨佔 100vw × 100vh） */
@@ -526,7 +531,6 @@ html.__tv-desktop-layout.__tv-fullscreen-layout .note-detail-mask .close-circle 
     background: linear-gradient(180deg, rgba(15, 15, 15, 0.72), rgba(15, 15, 15, 0.88));
     color: #f1f1f1;
     pointer-events: none;
-    transition: opacity 0.35s ease;
 }
 
 #__tv_note_meta.__tv-hud-dim {
