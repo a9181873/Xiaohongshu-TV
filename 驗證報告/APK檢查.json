@@ -1,0 +1,80 @@
+[
+  {
+    "file": "Xiaohongshu-TV-v1.2.8.apk",
+    "size": 94883,
+    "sha256": "89b7de8130dc72ecb057405dd74857a13f6befec41f5175c5672224dcbd57b6b",
+    "versionName": "1.2.8",
+    "versionCode": "12",
+    "minSdk": "21",
+    "targetSdk": "34",
+    "resourcesCompression": 0,
+    "resourcesDataOffset": 45424,
+    "resourceTableInstallRequirementsPass": true,
+    "certificateSha256": [
+      "fc9d8e97aeb567b2be9c6b73153853d26fe9734c15b7c801418f6d0fe41d8233"
+    ],
+    "scriptMatchesSource": true
+  },
+  {
+    "file": "Xiaohongshu-TV-v1.2.7.apk",
+    "size": 90787,
+    "sha256": "e748793a1c06ff724e486a77ff98a0203e0c135b252791ac407e0ad46574bbce",
+    "versionName": "1.2.7",
+    "versionCode": "11",
+    "minSdk": "21",
+    "targetSdk": "34",
+    "resourcesCompression": 0,
+    "resourcesDataOffset": 45424,
+    "resourceTableInstallRequirementsPass": true,
+    "certificateSha256": [
+      "fc9d8e97aeb567b2be9c6b73153853d26fe9734c15b7c801418f6d0fe41d8233"
+    ],
+    "scriptMatchesSource": true
+  },
+  {
+    "file": "Xiaohongshu-TV-v1.2.1.1.apk",
+    "size": 82536,
+    "sha256": "54174f13320a5ae3418e1c21beb49ec127b0e5a8a7b3accaa116c04d19f39172",
+    "versionName": "1.2.1.1",
+    "versionCode": "5",
+    "minSdk": "21",
+    "targetSdk": "34",
+    "resourcesCompression": 0,
+    "resourcesDataOffset": 45376,
+    "resourceTableInstallRequirementsPass": true,
+    "certificateSha256": [
+      "fc9d8e97aeb567b2be9c6b73153853d26fe9734c15b7c801418f6d0fe41d8233"
+    ],
+    "scriptMatchesSource": true
+  },
+  {
+    "file": "Xiaohongshu-TV-v1.2.1.apk",
+    "size": 78440,
+    "sha256": "e8efec4bb44830fc6c33e9a64ed9c7e59a9eb4231c156ee94c8af84e578cddfa",
+    "versionName": "1.2.1",
+    "versionCode": "4",
+    "minSdk": "21",
+    "targetSdk": "34",
+    "resourcesCompression": 8,
+    "resourcesDataOffset": 43037,
+    "resourceTableInstallRequirementsPass": false,
+    "certificateSha256": [
+      "fc9d8e97aeb567b2be9c6b73153853d26fe9734c15b7c801418f6d0fe41d8233"
+    ]
+  },
+  {
+    "file": "Xiaohongshu-TV-v1.2.apk",
+    "size": 78440,
+    "sha256": "f8a9b5c5fd2de6f4e0c58a69653334b32cdf179793756699d2c3421f68885948",
+    "versionName": "1.2",
+    "versionCode": "3",
+    "minSdk": "21",
+    "targetSdk": "34",
+    "resourcesCompression": 8,
+    "resourcesDataOffset": 43031,
+    "resourceTableInstallRequirementsPass": false,
+    "certificateSha256": [
+      "fc9d8e97aeb567b2be9c6b73153853d26fe9734c15b7c801418f6d0fe41d8233"
+    ]
+  }
+]

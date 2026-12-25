@@ -1,0 +1,105 @@
+{
+  "checkedAtUtc": "2026-12-20T10:17:06.394143+00:00",
+  "url": "https://www.rednote.com/zh/download",
+  "tlsVerification": "Default; no certificate bypass",
+  "environment": "Fresh desktop Chrome; no saved login",
+  "apkDownloaded": false,
+  "status": 200,
+  "page": {
+    "url": "https://www.rednote.com/zh/download",
+    "title": "下载小红书",
+    "text": "网页版 简体中文 ▾ 下载小红书 iOS 版 Android 版 活动",
+    "links": [
+      {
+        "text": "下载小红书",
+        "href": "https://rednote.onelink.me/YzT8?af_xp=qr&pid=rednote_web&c=rednote_m_download&af_dp=xhsdiscover%3A%2F%2Fhome&af_force_deeplink=true",
+        "download": null,
+        "class": "xhs-mobile-download"
+      }
+    ],
+    "controls": [
+      {
+        "tag": "DIV",
+        "text": "Android 版",
+        "outerHTML": "<div class=\"Android xhs-download-android\" data-v-1a23d678=\"\"><span class=\"android-icon xhs-download-android-icon\" data-v-1a23d678=\"\"><svg class=\"reds-icon\" width=\"24\" height=\"24\" data-v-1a23d678=\"\" data-v-55b36ac6=\"\"><use xlink:href=\"#Android\" data-v-55b36ac6=\"\"></use></svg></span>Android 版 <div class=\"qrcode-img xhs-download-qrcode-img\" style=\"background-image:url(https://fe-platform-s10.rednotecdn.com/formula-static/xhs-pc-web/public/resource/image/rednote-download-qr.0f6a3220.png);\" data-v-1a23d678=\"\"></div></div>"
+      }
+    ],
+    "apkStrings": []
+  },
+  "oneLinkHeaders": [
+    {
+      "profile": "desktop",
+      "checkedAtUtc": "2026-12-20T10:17:42.000046+00:00",
+      "method": "HEAD only; APK body never requested",
+      "redirects": [
+        {
+          "url": "https://rednote.onelink.me/YzT8?af_xp=qr&pid=rednote_web&c=rednote_m_download&af_dp=xhsdiscover%3A%2F%2Fhome&af_force_deeplink=true",
+          "status": 405,
+          "contentType": "text/plain; charset=utf-8",
+          "contentLength": "18",
+          "contentDisposition": null,
+          "location": null
+        }
+      ]
+    },
+    {
+      "profile": "android",
+      "checkedAtUtc": "2026-12-20T10:17:43.098180+00:00",
+      "method": "HEAD only; APK body never requested",
+      "redirects": [
+        {
+          "url": "https://rednote.onelink.me/YzT8?af_xp=qr&pid=rednote_web&c=rednote_m_download&af_dp=xhsdiscover%3A%2F%2Fhome&af_force_deeplink=true",
+          "status": 405,
+          "contentType": "text/plain; charset=utf-8",
+          "contentLength": "18",
+          "contentDisposition": null,
+          "location": null
+        }
+      ]
+    }
+  ],
+  "oneLinkGetProbe": [
+    {
+      "profile": "desktop",
+      "checkedAtUtc": "2026-12-20T10:18:20.448899+00:00",
+      "method": "Streamed GET: follow HTTPS redirects, read text only up to 128KiB; no APK body read",
+      "redirects": [
+        {
+          "url": "https://rednote.onelink.me/YzT8?af_xp=qr&pid=rednote_web&c=rednote_m_download&af_dp=xhsdiscover%3A%2F%2Fhome&af_force_deeplink=true",
+          "status": 301,
+          "contentType": "text/html",
+          "contentLength": "0",
+          "contentDisposition": null,
+          "location": "https://apps.apple.com/US/app/id741292507?mt=8"
+        }
+      ],
+      "storeDestination": "https://apps.apple.com/US/app/id741292507?mt=8"
+    },
+    {
+      "profile": "android",
+      "checkedAtUtc": "2026-12-20T10:18:21.532010+00:00",
+      "method": "Streamed GET: follow HTTPS redirects, read text only up to 128KiB; no APK body read",
+      "redirects": [
+        {
+          "url": "https://rednote.onelink.me/YzT8?af_xp=qr&pid=rednote_web&c=rednote_m_download&af_dp=xhsdiscover%3A%2F%2Fhome&af_force_deeplink=true",
+          "status": 200,
+          "contentType": "text/html; charset=utf-8",
+          "contentLength": "1786",
+          "contentDisposition": null,
+          "location": null
+        }
+      ],
+      "textBytesRead": 1786,
+      "title": [],
+      "downloadRelatedUrls": [],
+      "textStart": "<html> <head> <link rel=\"icon\" href=\"https://cdn.appsflyer.com/af-statics/images/favicon.ico\" type=\"image/x-icon\"/> <link rel=\"apple-touch-icon\" href=\"https://cdn.appsflyer.com/af-statics/images/favicon.png\" type=\"image/png\"/> <link rel=\"icon\" href=\"https://cdn.appsflyer.com/af-statics/images/favicon.png\" type=\"image/png\"/> </head> <body> <script t"
+    }
+  ],
+  "androidOneLinkDetails": {
+    "packageName": "com.xingin.xhs",
+    "appScheme": "xhsdiscover",
+    "normalizedStoreDestination": "market://details?id=com.xingin.xhs",
+    "directApkLinkFound": false,
+    "result": "Android OneLink generates an intent deep link, with a Google Play market fallback. Tracking referrer omitted."
+  }
+}

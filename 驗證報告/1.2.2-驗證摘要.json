@@ -1,0 +1,36 @@
+{
+  "checkedAtUtc": "2026-12-20T06:23:35.515289+00:00",
+  "apk": "Xiaohongshu-TV-v1.2.2.apk",
+  "apkBytes": 86632,
+  "apkSha256": "0cfcb9fac99b60aec762262a813a624540423368fc062849bd0a311e9e281e34",
+  "package": "com.jy.xiaohongshutv",
+  "versionName": "1.2.2",
+  "versionCode": 6,
+  "minSdk": 21,
+  "targetSdk": 34,
+  "build": "aapt2, javac, d8 completed; no compiler internal exception in final build",
+  "signatureVerification": {
+    "v1": true,
+    "v2": true,
+    "v3": true,
+    "certificateSha256": "fc9d8e97aeb567b2be9c6b73153853d26fe9734c15b7c801418f6d0fe41d8233"
+  },
+  "alignmentCheck": "zipalign -c -v 4 passed; resources.arsc uncompressed at offset 45376",
+  "tests": {
+    "passed": 10,
+    "apkPackaging": 1,
+    "browserDOM": 4,
+    "jvmErrorFormatting": 5
+  },
+  "zip": "Xiaohongshu-TV-v1.2.2.zip",
+  "zipBytes": 86837,
+  "deviceTesting": "Not performed; no connected Android TV or crash logs available. Root cause of 1.2.1.1 startup failure remains unconfirmed.",
+  "changes": [
+    "Remove global density / Resources mutation",
+    "Display native startup screen before WebView initialization",
+    "Show RuntimeException / LinkageError during initialization or resume",
+    "Keep failure-screen controls native and skip failed-provider lifecycle calls",
+    "Resume shared WebView timers after deferred initialization"
+  ],
+  "source": "https://chromium.googlesource.com/chromium/src/+/HEAD/android_webview/docs/how-does-loading-work.md#updating-the-asset-path-to-work-around-app-incompatibilities"
+}

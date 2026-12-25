@@ -1,0 +1,83 @@
+{
+  "checkedAtUtc": "2026-12-20T11:53:47.125743+00:00",
+  "environment": "Fresh desktop Chrome context; mobile UA; 1920x1080 TV viewport; not Android TV hardware",
+  "tlsVerification": "Default; ignore_https_errors not enabled",
+  "scope": "Public website only; no login, authentication or verification challenge interaction",
+  "stages": [
+    {
+      "stage": "home_before_script",
+      "url": "https://www.rednote.com/zh",
+      "title": "rednote（小红书）- 全球生活方式社区",
+      "cards": 10,
+      "tvInstalled": false,
+      "focus": [],
+      "verificationPage": false,
+      "videos": []
+    },
+    {
+      "stage": "home_with_tv_script",
+      "url": "https://www.rednote.com/zh",
+      "title": "rednote（小红书）- 全球生活方式社区",
+      "cards": 10,
+      "tvInstalled": true,
+      "focus": [
+        {
+          "tag": "A",
+          "className": "reds-note-trigger __tv-focus",
+          "href": "/zh/discovery/item/6b1d7b77000000002a013102"
+        }
+      ],
+      "verificationPage": false,
+      "videos": []
+    },
+    {
+      "stage": "remote_right",
+      "url": "https://www.rednote.com/zh",
+      "title": "rednote（小红书）- 全球生活方式社区",
+      "cards": 10,
+      "tvInstalled": true,
+      "focus": [
+        {
+          "tag": "A",
+          "className": "reds-note-trigger __tv-focus",
+          "href": "/zh/discovery/item/6b0421e6000000002b03cbe9"
+        }
+      ],
+      "verificationPage": false,
+      "videos": []
+    },
+    {
+      "stage": "remote_left",
+      "url": "https://www.rednote.com/zh",
+      "title": "rednote（小红书）- 全球生活方式社区",
+      "cards": 10,
+      "tvInstalled": true,
+      "focus": [
+        {
+          "tag": "A",
+          "className": "reds-note-trigger __tv-focus",
+          "href": "/zh/discovery/item/6b1d7b77000000002a013102"
+        }
+      ],
+      "verificationPage": false,
+      "videos": []
+    },
+    {
+      "stage": "note_before_reinjection",
+      "url": "https://www.rednote.com/website-login/error",
+      "title": "安全限制",
+      "cards": 0,
+      "tvInstalled": false,
+      "focus": [],
+      "verificationPage": true,
+      "videos": []
+    }
+  ],
+  "pagesRequests": [],
+  "networkFailures": [],
+  "browserVersion": "159.0.8154.108",
+  "userAgent": "Mozilla/5.0 (Linux; Android 13; SmartTV) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+  "homeHttpStatus": 200,
+  "error": "RuntimeError: Website verification page observed; check stopped without interaction",
+  "limitation": "Observed public website only; not an iOS or Android native App test; not a TV SSL reproduction"
+}

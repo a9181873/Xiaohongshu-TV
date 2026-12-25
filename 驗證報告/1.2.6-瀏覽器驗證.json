@@ -1,0 +1,19 @@
+{
+  "environment": "Fresh Chrome, app desktop UA, default TLS, 1920x1080",
+  "home": {
+    "cards": 28,
+    "focus": true,
+    "width": 1920,
+    "bodyWidth": 1920,
+    "status": 200
+  },
+  "videoSelected": true,
+  "note": {
+    "path": "/zh/discovery/item/6a72ae9d0000000006007644",
+    "time": 3.702461,
+    "paused": false,
+    "error": null,
+    "advancedSeconds": 3.7
+  },
+  "backHandled": true
+}

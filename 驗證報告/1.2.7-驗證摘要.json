@@ -1,0 +1,50 @@
+{
+ "version": "1.2.7",
+ "versionCode": 11,
+ "builtAt": "2026-12-20T20:58:26.124699+08:00",
+ "apk": {
+  "file": "Xiaohongshu-TV-v1.2.7.apk",
+  "bytes": 90787,
+  "sha256": "e748793a1c06ff724e486a77ff98a0203e0c135b252791ac407e0ad46574bbce"
+ },
+ "zip": {
+  "file": "Xiaohongshu-TV-v1.2.7.zip",
+  "bytes": 93045,
+  "sha256": "7fc0ce53bea5a43cfd4008d1217d513079786827ff6394ccd06b6d5a6305c72f"
+ },
+ "doc": {
+  "file": "安裝與遙控器說明.md",
+  "bytes": 17271,
+  "sha256": "50d6615888b23cd270b99848afc185fa532521a3d157175b3733dbfda715a5f4"
+ },
+ "signature": {
+  "v1": true,
+  "v2": true,
+  "v3": true,
+  "certificateSha256": "fc9d8e97aeb567b2be9c6b73153853d26fe9734c15b7c801418f6d0fe41d8233",
+  "sameKeyAsPrevious": true
+ },
+ "tests": {
+  "unittest_total": 18,
+  "passed": 18,
+  "breakdown": "1 APK packaging, 12 TV navigation/media DOM, 5 JVM StartupFailure"
+ },
+ "liveBrowser": {
+  "browser": "159.0.8154.108",
+  "passed": true,
+  "evidence": "驗證報告/1.2.7-聲音與瀏覽實測.json",
+  "note": "未登入、桌面 Chrome、與 App 相同桌面 UA、1920x1080；非 Android TV 真機"
+ },
+ "changes": [
+  "修正影片有畫面沒聲音：xgplayer 以 volume=0 自動播放，tv.js 在播放／開啟筆記時把 volume 設回 1 並解除 muted",
+  "新增選單「聲音開關」與 JS __tvToggleMute（尊重使用者關閉聲音的選擇）",
+  "SSL 錯誤依主要錯誤碼提供排查建議（錯誤 2 = 憑證網址不符 → 網路中間層/DNS）",
+  "頂端憑證錯誤橫幅 12 秒後自動收起，紀錄保留在「連線狀態」"
+ ],
+ "knownIssues": [
+  "DuckDuckGo HTML 搜尋端點（App 內建搜尋）目前回 HTTP 202 驗證挑戰頁、0 筆結果；其他引擎無站內索引",
+  "電視回報 pages.xiaohongshu.com 憑證錯誤 2（憑證網址不符）：PC 端憑證正常（*.xiaohongshu.com 至 2027-02），判定為電視端網路攔截/DNS 被導向，需使用者端排查",
+  "手機版網頁點筆記會被站方風控導向安全限制頁；請維持電視版面"
+ ],
+ "notVerifiedOnRealTv": true
+}

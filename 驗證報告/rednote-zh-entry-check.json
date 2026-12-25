@@ -1,0 +1,174 @@
+{
+  "checkedAtUtc": "2026-12-20T07:53:12.400741+00:00",
+  "requestedUrl": "https://www.rednote.com/zh",
+  "tlsVerification": "default (ignore_https_errors not enabled)",
+  "environment": "Fresh desktop Chrome context; no saved login and no TV hardware",
+  "browserVersion": "159.0.8154.108",
+  "httpStatus": 200,
+  "home": {
+    "url": "https://www.rednote.com/zh",
+    "title": "rednote（小红书）- 全球生活方式社区",
+    "links": [
+      {
+        "text": "",
+        "href": "https://www.rednote.com/zh",
+        "class": "active router-link-exact-active"
+      },
+      {
+        "text": "发现",
+        "href": "https://www.rednote.com/zh",
+        "class": "active router-link-exact-active link-wrapper"
+      },
+      {
+        "text": "精选",
+        "href": "https://www.rednote.com/zh/trends",
+        "class": "link-wrapper"
+      },
+      {
+        "text": "发布",
+        "href": "https://creator.rednote.com/login?source=official",
+        "class": "link-wrapper"
+      },
+      {
+        "text": "通知",
+        "href": "https://www.rednote.com/zh#",
+        "class": "link-wrapper bottom-channel"
+      },
+      {
+        "text": "登录",
+        "href": "https://www.rednote.com/zh/login",
+        "class": "login-btn xhs-sidebar-login-link"
+      },
+      {
+        "text": "推荐",
+        "href": "https://www.rednote.com/zh",
+        "class": "channel active"
+      },
+      {
+        "text": "穿搭",
+        "href": "https://www.rednote.com/zh?channel_id=homefeed.fashion_v3",
+        "class": "channel"
+      },
+      {
+        "text": "美食",
+        "href": "https://www.rednote.com/zh?channel_id=homefeed.food_v3",
+        "class": "channel"
+      },
+      {
+        "text": "彩妆",
+        "href": "https://www.rednote.com/zh?channel_id=homefeed.cosmetics_v3",
+        "class": "channel"
+      },
+      {
+        "text": "影视",
+        "href": "https://www.rednote.com/zh?channel_id=homefeed.movie_and_tv_v3",
+        "class": "channel"
+      },
+      {
+        "text": "KPOP",
+        "href": "https://www.rednote.com/zh?channel_id=homefeed.kpop_v3",
+        "class": "channel"
+      },
+      {
+        "text": "职场",
+        "href": "https://www.rednote.com/zh?channel_id=homefeed.career_v3",
+        "class": "channel"
+      },
+      {
+        "text": "情感",
+        "href": "https://www.rednote.com/zh?channel_id=homefeed.love_v3",
+        "class": "channel"
+      },
+      {
+        "text": "家居",
+        "href": "https://www.rednote.com/zh?channel_id=homefeed.household_product_v3",
+        "class": "channel"
+      },
+      {
+        "text": "游戏",
+        "href": "https://www.rednote.com/zh?channel_id=homefeed.gaming_v3",
+        "class": "channel"
+      },
+      {
+        "text": "旅行",
+        "href": "https://www.rednote.com/zh?channel_id=homefeed.travel_v3",
+        "class": "channel"
+      },
+      {
+        "text": "健身",
+        "href": "https://www.rednote.com/zh?channel_id=homefeed.fitness_v3",
+        "class": "channel"
+      },
+      {
+        "text": "视频",
+        "href": "https://www.rednote.com/zh?channel_id=homefeed.video_v3",
+        "class": "channel"
+      },
+      {
+        "text": "下载小红书",
+        "href": "https://www.rednote.com/zh/download",
+        "class": "xhs-home-download"
+      }
+    ],
+    "loginControls": [
+      {
+        "tag": "A",
+        "text": "登录",
+        "id": "login-btn",
+        "class": "login-btn xhs-sidebar-login-link",
+        "role": null,
+        "href": "/zh/login",
+        "outerHTML": "<a data-v-fe1309c6=\"\" id=\"login-btn\" class=\"login-btn xhs-sidebar-login-link\" href=\"/zh/login\"><span data-v-fe1309c6=\"\">登录</span></a>"
+      }
+    ]
+  },
+  "interactive": {
+    "checkedAtUtc": "2026-12-20T07:54:12.380364+00:00",
+    "tlsVerification": "default (ignore_https_errors not enabled)",
+    "method": "Real __tvClick from initial TV focus; no locator.click or login attempted",
+    "homeHttpStatus": 200,
+    "initialTvFocus": {
+      "tag": "A",
+      "href": "/zh/discovery/item/6af9ad35000000002a012947",
+      "class": "cover mask ld __tv-focus",
+      "text": "",
+      "coverCount": 28
+    },
+    "afterTvClick": {
+      "url": "https://www.rednote.com/zh/discovery/item/6af9ad35000000002a012947",
+      "title": "一边瘦背一边降皮质醇的跟练 - 小红书",
+      "noteContainers": [
+        {
+          "class": "note-detail-mask",
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "class": "note-scroller",
+          "width": 439,
+          "height": 854
+        }
+      ],
+      "videos": 0,
+      "focus": [
+        {
+          "tag": "BUTTON",
+          "href": null,
+          "class": "reds-button-new follow-button large primary __tv-focus"
+        }
+      ]
+    },
+    "officialLogin": {
+      "httpStatus": 200,
+      "url": "https://www.rednote.com/zh/login",
+      "title": "登录 - rednote - share, connect, love",
+      "qrElements": 0,
+      "loginForms": 0,
+      "observedOptions": [
+        "Google",
+        "Apple",
+        "Mobile phone or QR code"
+      ]
+    }
+  }
+}

@@ -1,0 +1,199 @@
+{
+ "checkedAtUtc": "2026-12-20T15:47:00.986073+00:00",
+ "apk": "Xiaohongshu-TV-v1.2.8.apk",
+ "environment": "Fresh desktop Chrome context; TV desktop UA; 1920x1080; not Android TV hardware",
+ "tlsVerification": "Default; ignore_https_errors not enabled",
+ "scope": "Public website only; no login or verification challenge interaction",
+ "stages": [
+  {
+   "url": "https://www.rednote.com/zh",
+   "cards": 28,
+   "focus": "cover mask ld __tv-focus",
+   "focusHref": "/zh/discovery/item/68b017a9000000001b020d30",
+   "video": null,
+   "stage": "home_with_tv_script"
+  },
+  {
+   "url": "https://www.rednote.com/zh",
+   "cards": 28,
+   "focus": "cover mask ld __tv-focus",
+   "focusHref": "/zh/discovery/item/6a2184950000000022020e9b",
+   "video": null,
+   "stage": "remote_right"
+  },
+  {
+   "url": "https://www.rednote.com/zh/discovery/item/6a2184950000000022020e9b",
+   "cards": 28,
+   "focus": "__tv-focus",
+   "focusHref": null,
+   "video": {
+    "muted": false,
+    "volume": 1,
+    "paused": false,
+    "t": 1.22,
+    "ready": 4,
+    "audio": 11321
+   },
+   "stage": "video_note_after_open"
+  },
+  {
+   "url": "https://www.rednote.com/zh/discovery/item/6a2184950000000022020e9b",
+   "cards": 28,
+   "focus": "__tv-focus",
+   "focusHref": null,
+   "video": {
+    "muted": false,
+    "volume": 1,
+    "paused": true,
+    "t": 1.24,
+    "ready": 4,
+    "audio": 11680
+   },
+   "stage": "ok_pause"
+  },
+  {
+   "url": "https://www.rednote.com/zh/discovery/item/6a2184950000000022020e9b",
+   "cards": 28,
+   "focus": "__tv-focus",
+   "focusHref": null,
+   "video": {
+    "muted": false,
+    "volume": 1,
+    "paused": false,
+    "t": 2.74,
+    "ready": 4,
+    "audio": 22166
+   },
+   "stage": "ok_resume"
+  },
+  {
+   "url": "https://www.rednote.com/zh/discovery/item/6a2184950000000022020e9b",
+   "cards": 28,
+   "focus": "__tv-focus",
+   "focusHref": null,
+   "video": {
+    "muted": true,
+    "volume": 1,
+    "paused": false,
+    "t": 3.14,
+    "ready": 4,
+    "audio": 25529
+   },
+   "stage": "menu_sound_off"
+  },
+  {
+   "url": "https://www.rednote.com/zh/discovery/item/6a2184950000000022020e9b",
+   "cards": 28,
+   "focus": "__tv-focus",
+   "focusHref": null,
+   "video": {
+    "muted": false,
+    "volume": 1,
+    "paused": false,
+    "t": 3.58,
+    "ready": 4,
+    "audio": 28230
+   },
+   "stage": "menu_sound_on"
+  },
+  {
+   "url": "https://www.rednote.com/zh",
+   "cards": 28,
+   "focus": "cover mask ld __tv-focus",
+   "focusHref": "/zh/discovery/item/68b017a9000000001b020d30",
+   "video": null,
+   "stage": "tv_back"
+  }
+ ],
+ "xiaohongshuRequests": [
+  {
+   "url": "https://pages.xiaohongshu.com/data/sem_sdk",
+   "host": "pages.xiaohongshu.com",
+   "type": "xhr"
+  },
+  {
+   "url": "https://pages.xiaohongshu.com/data/xhs_pc_nps",
+   "host": "pages.xiaohongshu.com",
+   "type": "xhr"
+  },
+  {
+   "url": "https://picasso-static.xiaohongshu.com/fe-platform/c255f0ae809f8045561a80737b6aec25139f7607.png",
+   "host": "picasso-static.xiaohongshu.com",
+   "type": "image"
+  },
+  {
+   "url": "https://picasso-static.xiaohongshu.com/fe-platform/a61db6b1917b6c5c1e8f30bbeea9118a7bdbbe74.png",
+   "host": "picasso-static.xiaohongshu.com",
+   "type": "image"
+  }
+ ],
+ "hosts": {
+  "www.rednote.com": 3,
+  "as.rednote.com": 9,
+  "fe-platform-s10.rednotecdn.com": 50,
+  "fe-s10.rednotecdn.com": 1,
+  "sns-web-i10.rednotecdn.com": 56,
+  "sns-avatar-qc.rednotecdn.com": 75,
+  "fe-picasso-s10.rednotecdn.com": 4,
+  "webapi.rednote.com": 22,
+  "pages.xiaohongshu.com": 2,
+  "t2.rnote.com": 71,
+  "apm-fe.rnote.com": 23,
+  "sns-v27.rednotecdn.com": 4,
+  "picasso-static.xiaohongshu.com": 2
+ },
+ "browserVersion": "159.0.8154.108",
+ "homeHttpStatus": 200,
+ "pickedVideoNote": "/zh/discovery/item/6a2184950000000022020e9b",
+ "tvBackHandled": true,
+ "urlProbes": [
+  {
+   "url": "https://www.xiaohongshu.com/explore",
+   "status": 200,
+   "finalUrl": "https://www.rednote.com/",
+   "contentType": "text/html; charset=utf-8"
+  },
+  {
+   "url": "https://www.rednote.com/en?source=official",
+   "status": 200,
+   "finalUrl": "https://www.rednote.com/en?source=official",
+   "contentType": "text/html; charset=utf-8"
+  },
+  {
+   "url": "https://www.rednote.com/web-login/qrcode-transfer",
+   "status": 200,
+   "finalUrl": "https://www.rednote.com/web-login/qrcode-transfer",
+   "contentType": "text/html; charset=UTF-8"
+  },
+  {
+   "url": "https://www.rednote.com/zh/login",
+   "status": 200,
+   "finalUrl": "https://www.rednote.com/zh/login",
+   "contentType": "text/html; charset=utf-8"
+  },
+  {
+   "url": "https://www.xiaohongshu.com/web-login/qrcode-transfer",
+   "status": 200,
+   "finalUrl": "https://www.xiaohongshu.com/web-login/qrcode-transfer",
+   "contentType": "text/html; charset=UTF-8"
+  }
+ ],
+ "checks": {
+  "home_200": true,
+  "home_cards": true,
+  "focus_after_inject": true,
+  "remote_right_moved_focus": true,
+  "video_opened": true,
+  "video_autoplay_with_sound": true,
+  "ok_paused": true,
+  "ok_resumed_with_sound": true,
+  "menu_muted": true,
+  "menu_unmuted": true,
+  "tv_back_handled": true,
+  "no_www_xiaohongshu_requests": true,
+  "rednote_en_200": true,
+  "rednote_qr_transfer_200": true,
+  "xiaohongshu_explore_redirects_to_rednote_on_pc": true
+ },
+ "passed": true
+}

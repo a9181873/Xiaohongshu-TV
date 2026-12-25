@@ -1,0 +1,31 @@
+{
+  "checkedAtUtc": "2026-12-20T10:05:44.704817+00:00",
+  "apk": "Xiaohongshu-TV-v1.2.4.apk",
+  "apkBytes": 90728,
+  "apkSha256": "249554bf43f8d8c263ee7921099d763bd1e5cbb59701ce4e66ed69e508f80320",
+  "versionName": "1.2.4",
+  "versionCode": 8,
+  "package": "com.jy.xiaohongshutv",
+  "checks": {
+    "build": "passed",
+    "zipalign4": "passed",
+    "signatureV1V2V3": "passed",
+    "existingTestsPassed": 10,
+    "archiveIntegrity": "passed"
+  },
+  "changes": [
+    "SSL callbacks always cancel the failing connection; preserve latest diagnostic in Activity memory",
+    "Persistent visible warning instead of automatic recurring SSL dialogs",
+    "One transient SSL notification per main-page navigation",
+    "Independent main-frame load-error dialog with its own error code",
+    "Menu exposes latest certificate diagnostic, which may be from a previous page"
+  ],
+  "limitations": [
+    "No Android TV hardware test or injected Android SSL-callback test",
+    "User certificate expiry claim could not be reproduced; no remote certificate repair",
+    "Cancelled resources may leave content or functionality incomplete"
+  ],
+  "liveResourceReport": "rednote-resource-check.json",
+  "zip": "Xiaohongshu-TV-v1.2.4.zip",
+  "zipBytes": 89499
+}

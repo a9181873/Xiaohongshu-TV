@@ -1,0 +1,81 @@
+版本：1.2.8（versionCode 12）
+APK：C:\Users\JY\Desktop\Xiaohongshu-TV-v1.1\Xiaohongshu-TV-v1.2.8.apk
+大小：94883 bytes
+SHA-256：89b7de8130dc72ecb057405dd74857a13f6befec41f5175c5672224dcbd57b6b
+ZIP：Xiaohongshu-TV-v1.2.8.zip  94742 bytes  SHA-256：d7a021195aec6c9b781f76c36d4a8abe4689d43ca3e7d5bb44940b340bd916aa
+說明文件：20537 bytes  SHA-256：edb4267ef36b74390295716eb88fd13014d5cc3e6576ff39624f6703399c56a8
+
+ZIP testzip：None
+  AndroidManifest.xml             4720  deflated
+  res/drawable-nodpi-v4/banner.png   23111  stored
+  res/drawable-nodpi-v4/ic_launcher.png   20678  stored
+  resources.arsc                   852  stored
+  assets/tv.css                   1805  deflated
+  assets/tv.js                   37498  deflated
+  classes.dex                    59844  deflated
+  META-INF/XHSTV.SF                794  deflated
+  META-INF/XHSTV.RSA              1391  deflated
+  META-INF/MANIFEST.MF             667  deflated
+tv.js in APK == 原始碼/assets/tv.js：True
+tv.css in APK == 原始碼/assets/tv.css：True
+classes.dex 含 SiteUrls 類別字串：True
+
+>> C:\Users\JY\AppData\Local\Temp\opencode\xhs\tools\build-tools\android-14\zipalign.exe -c -v 4 C:\Users\JY\Desktop\Xiaohongshu-TV-v1.1\Xiaohongshu-TV-v1.2.8.apk
+Verifying alignment of C:\Users\JY\Desktop\Xiaohongshu-TV-v1.1\Xiaohongshu-TV-v1.2.8.apk (4)...
+      49 AndroidManifest.xml (OK - compressed)
+    1520 res/drawable-nodpi-v4/banner.png (OK)
+   24700 res/drawable-nodpi-v4/ic_launcher.png (OK)
+   45424 resources.arsc (OK)
+   46319 assets/tv.css (OK - compressed)
+   46948 assets/tv.js (OK - compressed)
+   55807 classes.dex (OK - compressed)
+   84394 META-INF/XHSTV.SF (OK - compressed)
+   84936 META-INF/XHSTV.RSA (OK - compressed)
+   86076 META-INF/MANIFEST.MF (OK - compressed)
+Verification succesful
+
+>> C:\Users\JY\AppData\Local\Temp\opencode\xhs\tools\build-tools\android-14\apksigner.bat verify --verbose --print-certs C:\Users\JY\Desktop\Xiaohongshu-TV-v1.1\Xiaohongshu-TV-v1.2.8.apk
+Verifies
+Verified using v1 scheme (JAR signing): true
+Verified using v2 scheme (APK Signature Scheme v2): true
+Verified using v3 scheme (APK Signature Scheme v3): true
+Verified using v3.1 scheme (APK Signature Scheme v3.1): false
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+Signer #1 certificate DN: CN=XHS TV Personal, OU=Personal, O=Personal, L=Taipei, ST=Taipei, C=TW
+Signer #1 certificate SHA-256 digest: fc9d8e97aeb567b2be9c6b73153853d26fe9734c15b7c801418f6d0fe41d8233
+Signer #1 certificate SHA-1 digest: 375f2b941cd9bef9d13f5a3b55203eb9f9b2a529
+Signer #1 certificate MD5 digest: 3578ac51b9fdd271aeeaeca7e15dda9f
+Signer #1 key algorithm: RSA
+Signer #1 key size (bits): 2048
+Signer #1 public key SHA-256 digest: d63a67c549d6c275876df76c1022471ac8d9b18339c96c42cf50be25d5c47f91
+Signer #1 public key SHA-1 digest: 370728268b01e8c21e6f9919904f8580c34c4717
+Signer #1 public key MD5 digest: a5fe4c0f35af27cfcf728b68daf1209d
+
+>> C:\Users\JY\AppData\Local\Temp\opencode\xhs\tools\build-tools\android-14\aapt2.exe dump badging C:\Users\JY\Desktop\Xiaohongshu-TV-v1.1\Xiaohongshu-TV-v1.2.8.apk
+package: name='com.jy.xiaohongshutv' versionCode='12' versionName='1.2.8' platformBuildVersionName='14' platformBuildVersionCode='34' compileSdkVersion='34' compileSdkVersionCodename='14'
+sdkVersion:'21'
+targetSdkVersion:'34'
+uses-permission: name='android.permission.INTERNET'
+uses-permission: name='android.permission.ACCESS_NETWORK_STATE'
+application-label:'小紅書 TV'
+application-icon-160:'res/drawable-nodpi-v4/ic_launcher.png'
+application-icon-65535:'res/drawable-nodpi-v4/ic_launcher.png'
+application: label='小紅書 TV' icon='res/drawable-nodpi-v4/ic_launcher.png' banner='res/drawable-nodpi-v4/banner.png'
+launchable-activity: name='com.jy.xiaohongshutv.MainActivity'  label='小紅書 TV' icon=''
+leanback-launchable-activity: name='com.jy.xiaohongshutv.MainActivity'  label='小紅書 TV' icon='' banner='res/drawable-nodpi-v4/banner.png'
+feature-group: label=''
+  uses-feature-not-required: name='android.hardware.touchscreen'
+  uses-feature-not-required: name='android.software.leanback'
+  uses-feature: name='android.hardware.screen.landscape'
+  uses-implied-feature: name='android.hardware.screen.landscape' reason='one or more activities have specified a landscape orientation'
+main
+supports-screens: 'small' 'normal' 'large' 'xlarge'
+supports-any-density: 'true'
+locales: '--_--'
+densities: '160' '65535'
+
+自動測試：23 項通過（1 APK 封裝、12 瀏覽器 DOM 導覽與媒體控制、5 JVM StartupFailure、5 舊站網域改寫／SSL 接線：3 JVM SiteUrls + 2 原始碼檢查）
+實測：驗證報告/1.2.8-瀏覽與網域改寫實測.json（Chrome 159、未登入、1920x1080，15 項全過）
+未在實體 Android TV 真機驗證。

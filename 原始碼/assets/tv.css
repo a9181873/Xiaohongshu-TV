@@ -1,0 +1,560 @@
+/* ===== YouTube TV 深色劇院介面（支援 640p / 960p / 720p / 1080p 所有電視視口） ===== */
+html.__tv-desktop-layout {
+    --tv-nav-text: 19px;
+    --tv-nav-text: clamp(18px, 1.2vw, 22px);
+    --tv-card-text: 17px;
+    --tv-card-text: clamp(17px, 1.0vw, 19px);
+    --tv-meta-text: 15px;
+    --tv-meta-text: clamp(14px, 0.9vw, 16px);
+    --tv-bg: #0f0f0f;
+    --tv-surface: #1a1a1a;
+    --tv-chip: #272727;
+    --tv-text: #f1f1f1;
+    --tv-muted: #aaaaaa;
+    background-color: #0f0f0f !important;
+    color: #f1f1f1 !important;
+    color-scheme: dark;
+}
+
+html.__tv-desktop-layout body,
+html.__tv-desktop-layout #app,
+html.__tv-desktop-layout #global,
+html.__tv-desktop-layout .main-container,
+html.__tv-desktop-layout .main-content,
+html.__tv-desktop-layout #mfContainer,
+html.__tv-desktop-layout .feeds-page,
+html.__tv-desktop-layout .search-layout,
+html.__tv-desktop-layout .search-layout__main {
+    background-color: #0f0f0f !important;
+    color: #f1f1f1 !important;
+}
+
+/* 永久隱藏所有「打開／下載 App」、反饋、NPS 調查、懸浮雜訊與留言區登入條 */
+html.__tv-desktop-layout .xhs-home-download,
+html.__tv-desktop-layout .xhs-mobile-download,
+html.__tv-desktop-layout .xhs-download-attribution-qr,
+html.__tv-desktop-layout .xhs-download-attribution-popover,
+html.__tv-desktop-layout .xhs-download-attribution-trigger,
+html.__tv-desktop-layout .explore-bottom-cta,
+html.__tv-desktop-layout .floating-btn-sets,
+html.__tv-desktop-layout .reload,
+html.__tv-desktop-layout #small-more-info,
+html.__tv-desktop-layout .xhs-feedback-notice,
+html.__tv-desktop-layout .reds-alert-wrapper,
+html.__tv-desktop-layout .comments-login,
+html.__tv-desktop-layout [class*="nps-"],
+html.__tv-desktop-layout [class*="-nps"],
+html.__tv-desktop-layout [class*="feedback-modal"],
+html.__tv-desktop-layout [class*="feedback-dialog"],
+html.__tv-desktop-layout [class*="feedback-pop"],
+html.__tv-desktop-layout [class*="survey-modal"],
+html.__tv-desktop-layout [class*="open-app"],
+html.__tv-desktop-layout [class*="launch-app"],
+html.__tv-desktop-layout [class*="download-app"],
+html.__tv-desktop-layout [class*="app-banner"],
+html.__tv-desktop-layout [class*="smart-banner"],
+html.__tv-desktop-layout a[href*="/download"],
+html.__tv-desktop-layout a[href*="onelink.me"] {
+    display: none !important;
+}
+
+/* 非登入頁零閃爍隱藏自動彈出的登入視窗（保留 DOM 供 JS 背景關閉以解除 body scroll lock） */
+html.__tv-desktop-layout:not(.__tv-login-page) .xhs-login-modal:not(.xhs-login-full-page),
+html.__tv-desktop-layout:not(.__tv-login-page) .xhs-overseas-login-host,
+html.__tv-desktop-layout:not(.__tv-login-page) .xhs-adaptive-login-modal,
+html.__tv-desktop-layout:not(.__tv-login-page) .xhs-third-party-modal:not(.xhs-login-full-page),
+html.__tv-desktop-layout:not(.__tv-login-page) .login-modal {
+    opacity: 0 !important;
+    visibility: hidden !important;
+    pointer-events: none !important;
+}
+
+/* 解除外層 1728px 寬度上限，讓畫面吃滿整個電視螢幕 */
+html.__tv-desktop-layout #global.layout,
+html.__tv-desktop-layout #global.layout.limit,
+html.__tv-desktop-layout .header-container,
+html.__tv-desktop-layout header.mask-paper,
+html.__tv-desktop-layout .main-container {
+    width: 100% !important;
+    max-width: 100% !important;
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+}
+
+/* 萬一遇到行動版容器，也強制展開滿版而非置中 450px */
+html.__tv-desktop-layout .explore-mobile-feed {
+    width: 100% !important;
+    max-width: 100% !important;
+}
+
+/* YouTube TV 風格深色頂部導覽列 */
+html.__tv-desktop-layout .header-container,
+html.__tv-desktop-layout header.mask-paper {
+    background: rgba(15, 15, 15, 0.96) !important;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08) !important;
+}
+
+html.__tv-desktop-layout .header-logo {
+    background: #ffffff !important;
+    padding: 4px 10px !important;
+    border-radius: 999px !important;
+    box-sizing: content-box !important;
+}
+
+html.__tv-desktop-layout .xhs-feed-centered-search,
+html.__tv-desktop-layout .header-container .input-box {
+    background: #272727 !important;
+    border: 1px solid rgba(255, 255, 255, 0.14) !important;
+    border-radius: 999px !important;
+}
+
+html.__tv-desktop-layout #search-input,
+html.__tv-desktop-layout .header-container .input-box input {
+    background: transparent !important;
+    color: #f1f1f1 !important;
+    font-size: var(--tv-nav-text);
+}
+
+html.__tv-desktop-layout #search-input::placeholder {
+    color: #aaaaaa !important;
+}
+
+html.__tv-desktop-layout .header-container .search-icon svg {
+    color: #cccccc !important;
+    fill: #cccccc !important;
+}
+
+/* 頂部右上角 TV 快捷按鈕（登入／帳號、選單） */
+#__tv_header_actions {
+    position: fixed;
+    top: 15px;
+    right: 24px;
+    z-index: 1001;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.tv-pill-btn {
+    background: #272727 !important;
+    color: #f1f1f1 !important;
+    border: 1px solid rgba(255, 255, 255, 0.2) !important;
+    border-radius: 999px !important;
+    padding: 8px 18px !important;
+    font: 600 16px/1.2 sans-serif !important;
+    cursor: pointer !important;
+    white-space: nowrap !important;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.35) !important;
+}
+
+.tv-pill-btn-primary {
+    background: #ff2442 !important;
+    border-color: rgba(255, 255, 255, 0.28) !important;
+    color: #ffffff !important;
+}
+
+/* 頂部分類膠囊列（YouTube TV Category Chips — 完整展開自動換行，絕不截斷） */
+html.__tv-desktop-layout .channel-container,
+html.__tv-desktop-layout #channel-container,
+html.__tv-desktop-layout .channel-scroll-container {
+    width: 100% !important;
+    max-width: 100% !important;
+    height: auto !important;
+    min-height: 54px !important;
+    overflow: visible !important;
+    background: transparent !important;
+}
+
+html.__tv-desktop-layout .channel-container .content-container {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    align-items: center !important;
+    gap: 8px 10px !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    height: auto !important;
+    padding: 12px 0 16px !important;
+    overflow: visible !important;
+    white-space: normal !important;
+}
+
+html.__tv-desktop-layout #mfContainer .channel,
+html.__tv-desktop-layout .channel-container .channel {
+    background: #272727 !important;
+    color: #e8e8e8 !important;
+    border-radius: 10px !important;
+    padding: 7px 15px !important;
+    height: auto !important;
+    min-height: 36px !important;
+    line-height: 1.35 !important;
+    font-size: var(--tv-meta-text) !important;
+    font-weight: 600 !important;
+    box-sizing: border-box !important;
+}
+
+html.__tv-desktop-layout #mfContainer .channel.active,
+html.__tv-desktop-layout .channel-container .channel.active {
+    background: #f1f1f1 !important;
+    color: #0f0f0f !important;
+    font-weight: 700 !important;
+}
+
+/* 左側欄（標準桌面模式時同樣套用深色主題） */
+html.__tv-desktop-layout .xhs-rednote-sidebar,
+html.__tv-desktop-layout .side-bar {
+    background-color: #0f0f0f !important;
+    color: #f1f1f1 !important;
+}
+
+html.__tv-desktop-layout .xhs-rednote-sidebar .link-wrapper .channel,
+html.__tv-desktop-layout .xhs-rednote-sidebar .login-btn {
+    font-size: var(--tv-nav-text);
+    color: #f1f1f1 !important;
+}
+
+html.__tv-desktop-layout .xhs-rednote-sidebar .link-wrapper .channel {
+    font-weight: 600;
+}
+
+/* 深色瀑布流卡片樣式 */
+html.__tv-desktop-layout #exploreFeeds .note-item,
+html.__tv-desktop-layout .feeds-container .note-item {
+    background: #1a1a1a !important;
+    border-radius: 16px !important;
+}
+
+html.__tv-desktop-layout #exploreFeeds .note-item .footer,
+html.__tv-desktop-layout .feeds-container .note-item .footer {
+    padding: 10px 12px 12px !important;
+    color: #f1f1f1 !important;
+}
+
+html.__tv-desktop-layout #exploreFeeds .note-item .footer a.title,
+html.__tv-desktop-layout #exploreFeeds .note-item .footer .title,
+html.__tv-desktop-layout .feeds-container .note-item .footer a.title {
+    color: #f1f1f1 !important;
+    text-shadow: 0.25px 0 currentColor;
+}
+
+html.__tv-desktop-layout #exploreFeeds .note-item .author-wrapper,
+html.__tv-desktop-layout #exploreFeeds .note-item .author-wrapper .name,
+html.__tv-desktop-layout #exploreFeeds .note-item .like-wrapper,
+html.__tv-desktop-layout #exploreFeeds .note-item .like-wrapper .count,
+html.__tv-desktop-layout .feeds-container .note-item .author-wrapper,
+html.__tv-desktop-layout .feeds-container .note-item .name,
+html.__tv-desktop-layout .feeds-container .note-item .count {
+    color: #aaaaaa !important;
+}
+
+html.__tv-desktop-layout #exploreFeeds .note-item .play-icon {
+    width: 32px;
+    height: 32px;
+    background-color: rgba(12, 12, 12, 0.85);
+}
+
+html.__tv-desktop-layout #exploreFeeds .note-item .play-icon svg {
+    width: 16px;
+    height: 16px;
+}
+
+html.__tv-desktop-layout .note-scroller .title {
+    font-size: var(--tv-nav-text);
+    line-height: 1.35;
+}
+
+html.__tv-desktop-layout .note-scroller .desc {
+    font-size: var(--tv-card-text);
+    line-height: 1.5;
+}
+
+/* YouTube TV 高對比白邊紅暈焦點框 */
+html.__tv-desktop-layout .__tv-focus {
+    outline: 3px solid #ffffff !important;
+    outline-offset: 2px !important;
+    box-shadow: 0 0 0 7px #ff2442 !important;
+}
+
+/* Chrome < 105 fallback and modern :has() rule kept separate */
+html.__tv-desktop-layout #exploreFeeds .note-item.__tv-focus-card {
+    z-index: 2;
+}
+
+html.__tv-desktop-layout #exploreFeeds .note-item:has(.__tv-focus) {
+    z-index: 2;
+}
+
+html.__tv-desktop-layout .arrow-controller.__tv-focus {
+    opacity: 1 !important;
+}
+
+/* ===== TV 全版模式（預設：隱藏左側欄、滿版響應式瀑布流、100% 劇院筆記） ===== */
+html.__tv-desktop-layout.__tv-fullscreen-layout .xhs-rednote-sidebar,
+html.__tv-desktop-layout.__tv-fullscreen-layout .side-bar {
+    display: none !important;
+}
+
+html.__tv-desktop-layout.__tv-fullscreen-layout .with-side-bar,
+html.__tv-desktop-layout.__tv-fullscreen-layout .main-content {
+    width: 100% !important;
+    max-width: 100% !important;
+    padding-left: 0 !important;
+    padding-right: 0 !important;
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+}
+
+html.__tv-desktop-layout.__tv-fullscreen-layout #mfContainer,
+html.__tv-desktop-layout.__tv-fullscreen-layout .feeds-page,
+html.__tv-desktop-layout.__tv-fullscreen-layout .search-layout,
+html.__tv-desktop-layout.__tv-fullscreen-layout .search-layout__main {
+    width: 100% !important;
+    max-width: 100% !important;
+    padding-left: 24px !important;
+    padding-right: 24px !important;
+    box-sizing: border-box !important;
+}
+
+html.__tv-desktop-layout.__tv-fullscreen-layout .xhs-feed-centered-search {
+    left: 50% !important;
+    transform: translateX(-50%) !important;
+}
+
+@media (max-width: 1100px) {
+    html.__tv-desktop-layout.__tv-fullscreen-layout .xhs-feed-centered-search {
+        left: 44% !important;
+        max-width: 42vw !important;
+    }
+}
+
+/* 滿版響應式瀑布流 Grid（覆寫 inline transform／固定寬度，消除右側留白） */
+html.__tv-desktop-layout.__tv-fullscreen-layout #exploreFeeds,
+html.__tv-desktop-layout.__tv-fullscreen-layout .feeds-page .feeds-container,
+html.__tv-desktop-layout.__tv-fullscreen-layout .search-layout .feeds-container {
+    display: grid !important;
+    grid-template-columns: repeat(auto-fill, minmax(185px, 1fr)) !important;
+    gap: 16px !important;
+    width: 100% !important;
+    height: auto !important;
+    align-items: start !important;
+}
+
+@media (min-width: 900px) {
+    html.__tv-desktop-layout.__tv-fullscreen-layout #exploreFeeds,
+    html.__tv-desktop-layout.__tv-fullscreen-layout .feeds-page .feeds-container,
+    html.__tv-desktop-layout.__tv-fullscreen-layout .search-layout .feeds-container {
+        grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)) !important;
+        gap: 18px !important;
+    }
+}
+
+@media (min-width: 1400px) {
+    html.__tv-desktop-layout.__tv-fullscreen-layout #exploreFeeds,
+    html.__tv-desktop-layout.__tv-fullscreen-layout .feeds-page .feeds-container,
+    html.__tv-desktop-layout.__tv-fullscreen-layout .search-layout .feeds-container {
+        grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)) !important;
+        gap: 22px !important;
+    }
+}
+
+html.__tv-desktop-layout.__tv-fullscreen-layout #exploreFeeds > section.note-item,
+html.__tv-desktop-layout.__tv-fullscreen-layout .feeds-container > section.note-item {
+    position: relative !important;
+    left: auto !important;
+    top: auto !important;
+    transform: none !important;
+    width: 100% !important;
+    margin: 0 !important;
+    overflow: visible !important;
+}
+
+html.__tv-desktop-layout.__tv-fullscreen-layout #exploreFeeds > section.note-item a.cover,
+html.__tv-desktop-layout.__tv-fullscreen-layout .feeds-container > section.note-item a.cover {
+    width: 100% !important;
+    max-height: 360px !important;
+}
+
+/* 100% 滿版筆記劇院檢視（預設關閉評論區，媒體獨佔 100vw × 100vh） */
+html.__tv-desktop-layout.__tv-fullscreen-layout .note-detail-mask,
+html.__tv-desktop-layout.__tv-fullscreen-layout .outer-link-container {
+    position: fixed !important;
+    left: 0 !important;
+    top: 0 !important;
+    right: 0 !important;
+    bottom: 0 !important;
+    width: 100vw !important;
+    height: 100vh !important;
+    background: #000000 !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    z-index: 2000 !important;
+}
+
+html.__tv-desktop-layout.__tv-fullscreen-layout .note-detail-mask .note-container,
+html.__tv-desktop-layout.__tv-fullscreen-layout .outer-link-container .note-container,
+html.__tv-desktop-layout.__tv-fullscreen-layout #noteContainer.note-container {
+    position: fixed !important;
+    left: 0 !important;
+    top: 0 !important;
+    transform: none !important;
+    display: flex !important;
+    width: 100vw !important;
+    max-width: 100vw !important;
+    height: 100vh !important;
+    max-height: 100vh !important;
+    margin: 0 !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+    background: #000000 !important;
+}
+
+html.__tv-desktop-layout.__tv-fullscreen-layout .note-detail-mask .media-container,
+html.__tv-desktop-layout.__tv-fullscreen-layout .outer-link-container .media-container {
+    flex: 1 1 auto !important;
+    width: 100vw !important;
+    min-width: 0 !important;
+    max-width: 100vw !important;
+    height: 100vh !important;
+    border-radius: 0 !important;
+    background: #000000 !important;
+}
+
+/* 預設關閉評論區 */
+html.__tv-desktop-layout.__tv-fullscreen-layout:not(.__tv-comments-open) .note-detail-mask .interaction-container,
+html.__tv-desktop-layout.__tv-fullscreen-layout:not(.__tv-comments-open) .outer-link-container .interaction-container {
+    display: none !important;
+}
+
+/* 使用者點開評論抽屜後滑出深色評論側欄 */
+html.__tv-desktop-layout.__tv-fullscreen-layout.__tv-comments-open .note-detail-mask .media-container,
+html.__tv-desktop-layout.__tv-fullscreen-layout.__tv-comments-open .outer-link-container .media-container {
+    width: auto !important;
+    max-width: none !important;
+}
+
+html.__tv-desktop-layout.__tv-fullscreen-layout.__tv-comments-open .note-detail-mask .interaction-container,
+html.__tv-desktop-layout.__tv-fullscreen-layout.__tv-comments-open .outer-link-container .interaction-container {
+    display: flex !important;
+    flex-direction: column !important;
+    flex: 0 0 380px !important;
+    flex: 0 0 clamp(300px, 32vw, 420px) !important;
+    width: 380px !important;
+    width: clamp(300px, 32vw, 420px) !important;
+    height: 100vh !important;
+    border-radius: 0 !important;
+    background: #181818 !important;
+    color: #f1f1f1 !important;
+    border-left: 1px solid rgba(255, 255, 255, 0.12) !important;
+}
+
+html.__tv-desktop-layout .interaction-container .author-container,
+html.__tv-desktop-layout .interaction-container .note-scroller,
+html.__tv-desktop-layout .interaction-container .engage-bar-container,
+html.__tv-desktop-layout .interaction-container .engage-bar,
+html.__tv-desktop-layout .interaction-container .interactions {
+    background: #181818 !important;
+    color: #f1f1f1 !important;
+    border-color: rgba(255, 255, 255, 0.1) !important;
+}
+
+html.__tv-desktop-layout .interaction-container .title,
+html.__tv-desktop-layout .interaction-container .desc,
+html.__tv-desktop-layout .interaction-container .content,
+html.__tv-desktop-layout .interaction-container .username,
+html.__tv-desktop-layout .interaction-container .author-wrapper .name {
+    color: #f1f1f1 !important;
+}
+
+html.__tv-desktop-layout .interaction-container a.tag,
+html.__tv-desktop-layout .interaction-container a[href*="/search_result"] {
+    color: #7cc4ff !important;
+}
+
+html.__tv-desktop-layout.__tv-comments-open .interaction-container .author-container {
+    padding-right: 124px !important;
+    box-sizing: border-box !important;
+}
+
+html.__tv-desktop-layout .interaction-container .date,
+html.__tv-desktop-layout .interaction-container .total,
+html.__tv-desktop-layout .interaction-container .info,
+html.__tv-desktop-layout .interaction-container .count {
+    color: #aaaaaa !important;
+}
+
+html.__tv-desktop-layout.__tv-fullscreen-layout .note-detail-mask .close-circle {
+    position: fixed !important;
+    top: 16px !important;
+    left: 16px !important;
+    z-index: 10002 !important;
+    background: rgba(24, 24, 24, 0.85) !important;
+    color: #ffffff !important;
+}
+
+/* 筆記劇院浮動 HUD（右上評論開關 ＋ 左下標題／上下換篇提示） */
+#__tv_note_hud {
+    position: fixed;
+    left: 0;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    pointer-events: none;
+    z-index: 10003;
+}
+
+#__tv_comments_btn {
+    position: fixed;
+    top: 16px;
+    right: 20px;
+    pointer-events: auto;
+    z-index: 10004;
+    background: rgba(24, 24, 24, 0.88) !important;
+    color: #f1f1f1 !important;
+    border: 1px solid rgba(255, 255, 255, 0.25) !important;
+    border-radius: 999px !important;
+    padding: 8px 18px !important;
+    font: 600 16px/1.25 sans-serif !important;
+    cursor: pointer !important;
+}
+
+#__tv_note_meta {
+    position: fixed;
+    left: 24px;
+    bottom: 24px;
+    max-width: 62vw;
+    padding: 12px 18px;
+    border-radius: 14px;
+    background: linear-gradient(180deg, rgba(15, 15, 15, 0.72), rgba(15, 15, 15, 0.88));
+    color: #f1f1f1;
+    pointer-events: none;
+    transition: opacity 0.35s ease;
+}
+
+#__tv_note_meta.__tv-hud-dim {
+    opacity: 0.22;
+}
+
+html.__tv-comments-open #__tv_note_meta {
+    display: none !important;
+}
+
+#__tv_note_meta .__tv-meta-author {
+    font: 700 15px/1.3 sans-serif;
+    color: #ffb3be;
+    margin-bottom: 4px;
+}
+
+#__tv_note_meta .__tv-meta-title {
+    font: 600 18px/1.35 sans-serif;
+    color: #ffffff;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+}
+
+#__tv_note_meta .__tv-meta-hint {
+    font: 500 13px/1.3 sans-serif;
+    color: #cccccc;
+    margin-top: 6px;
+}

@@ -1,0 +1,457 @@
+{
+  "checkedAtUtc": "2026-12-20T10:02:04.104125+00:00",
+  "entry": "https://www.rednote.com/zh",
+  "environment": "Fresh desktop Chrome context; no saved login and no Android TV hardware",
+  "tlsVerification": "Default verification; ignore_https_errors not enabled",
+  "scope": "Only the official public home page; no login or state-changing actions",
+  "hosts": {
+    "apm-fe.rnote.com": {
+      "requestCount": 28,
+      "resourceTypes": {
+        "Fetch": 19,
+        "Other": 9
+      },
+      "httpStatuses": {
+        "200": 19
+      }
+    },
+    "as.rednote.com": {
+      "requestCount": 13,
+      "resourceTypes": {
+        "Script": 2,
+        "Other": 4,
+        "XHR": 7
+      },
+      "httpStatuses": {
+        "200": 13
+      }
+    },
+    "fe-picasso-s10.rednotecdn.com": {
+      "requestCount": 7,
+      "resourceTypes": {
+        "Script": 1,
+        "Other": 3,
+        "XHR": 3
+      },
+      "httpStatuses": {
+        "200": 7
+      }
+    },
+    "fe-platform-s10.rednotecdn.com": {
+      "requestCount": 23,
+      "resourceTypes": {
+        "Script": 19,
+        "Stylesheet": 1,
+        "Image": 2,
+        "XHR": 1
+      },
+      "httpStatuses": {
+        "200": 23
+      }
+    },
+    "fe-s10.rednotecdn.com": {
+      "requestCount": 1,
+      "resourceTypes": {
+        "Image": 1
+      },
+      "httpStatuses": {
+        "200": 1
+      }
+    },
+    "pages.xiaohongshu.com": {
+      "requestCount": 4,
+      "resourceTypes": {
+        "Other": 2,
+        "XHR": 2
+      },
+      "httpStatuses": {
+        "200": 4
+      }
+    },
+    "sns-avatar-qc.rednotecdn.com": {
+      "requestCount": 35,
+      "resourceTypes": {
+        "Image": 35
+      },
+      "httpStatuses": {
+        "200": 35
+      }
+    },
+    "sns-web-i10.rednotecdn.com": {
+      "requestCount": 55,
+      "resourceTypes": {
+        "Image": 55
+      },
+      "httpStatuses": {
+        "200": 55
+      }
+    },
+    "t2.rnote.com": {
+      "requestCount": 34,
+      "resourceTypes": {
+        "Other": 17,
+        "XHR": 17
+      },
+      "httpStatuses": {
+        "200": 34
+      }
+    },
+    "webapi.rednote.com": {
+      "requestCount": 29,
+      "resourceTypes": {
+        "Other": 14,
+        "XHR": 14,
+        "Fetch": 1
+      },
+      "httpStatuses": {
+        "200": 29
+      }
+    },
+    "www.rednote.com": {
+      "requestCount": 4,
+      "resourceTypes": {
+        "Document": 1,
+        "Other": 1,
+        "XHR": 2
+      },
+      "httpStatuses": {
+        "200": 4
+      }
+    }
+  },
+  "redirects": [],
+  "failedRequests": [],
+  "certificateSummaries": [
+    {
+      "hostname": "www.rednote.com",
+      "issuer": "DNSPod TLS RSA CA 2025",
+      "subjectName": "*.rednote.com",
+      "protocol": "TLS 1.3",
+      "validFromUtc": "2026-01-23T00:00:00+00:00",
+      "validToUtc": "2027-01-22T23:59:59+00:00",
+      "expiredAtCheckTime": false
+    },
+    {
+      "hostname": "fe-platform-s10.rednotecdn.com",
+      "issuer": "DNSPod DV TLS RSA CA 2025",
+      "subjectName": "*.rednotecdn.com",
+      "protocol": "TLS 1.3",
+      "validFromUtc": "2026-09-11T00:00:00+00:00",
+      "validToUtc": "2027-03-25T23:59:59+00:00",
+      "expiredAtCheckTime": false
+    },
+    {
+      "hostname": "fe-s10.rednotecdn.com",
+      "issuer": "DNSPod DV TLS RSA CA 2025",
+      "subjectName": "*.rednotecdn.com",
+      "protocol": "TLS 1.3",
+      "validFromUtc": "2026-09-11T00:00:00+00:00",
+      "validToUtc": "2027-03-25T23:59:59+00:00",
+      "expiredAtCheckTime": false
+    },
+    {
+      "hostname": "sns-web-i10.rednotecdn.com",
+      "issuer": "DNSPod DV TLS RSA CA 2025",
+      "subjectName": "*.rednotecdn.com",
+      "protocol": "TLS 1.3",
+      "validFromUtc": "2026-09-11T00:00:00+00:00",
+      "validToUtc": "2027-03-25T23:59:59+00:00",
+      "expiredAtCheckTime": false
+    },
+    {
+      "hostname": "as.rednote.com",
+      "issuer": "DNSPod TLS RSA CA 2025",
+      "subjectName": "*.rednote.com",
+      "protocol": "TLS 1.3",
+      "validFromUtc": "2026-01-23T00:00:00+00:00",
+      "validToUtc": "2027-01-22T23:59:59+00:00",
+      "expiredAtCheckTime": false
+    },
+    {
+      "hostname": "sns-avatar-qc.rednotecdn.com",
+      "issuer": "DNSPod DV TLS RSA CA 2025",
+      "subjectName": "*.rednotecdn.com",
+      "protocol": "TLS 1.3",
+      "validFromUtc": "2026-09-11T00:00:00+00:00",
+      "validToUtc": "2027-03-25T23:59:59+00:00",
+      "expiredAtCheckTime": false
+    },
+    {
+      "hostname": "fe-picasso-s10.rednotecdn.com",
+      "issuer": "DNSPod DV TLS RSA CA 2025",
+      "subjectName": "*.rednotecdn.com",
+      "protocol": "TLS 1.3",
+      "validFromUtc": "2026-09-11T00:00:00+00:00",
+      "validToUtc": "2027-03-25T23:59:59+00:00",
+      "expiredAtCheckTime": false
+    },
+    {
+      "hostname": "webapi.rednote.com",
+      "issuer": "DNSPod TLS RSA CA 2025",
+      "subjectName": "*.rednote.com",
+      "protocol": "TLS 1.3",
+      "validFromUtc": "2026-01-23T00:00:00+00:00",
+      "validToUtc": "2027-01-22T23:59:59+00:00",
+      "expiredAtCheckTime": false
+    },
+    {
+      "hostname": "pages.xiaohongshu.com",
+      "issuer": "DNSPod TLS RSA CA 2025",
+      "subjectName": "*.xiaohongshu.com",
+      "protocol": "TLS 1.2",
+      "validFromUtc": "2026-01-21T00:00:00+00:00",
+      "validToUtc": "2027-02-19T23:59:59+00:00",
+      "expiredAtCheckTime": false
+    },
+    {
+      "hostname": "t2.rnote.com",
+      "issuer": "DNSPod DV TLS RSA CA 2025",
+      "subjectName": "*.rnote.com",
+      "protocol": "TLS 1.3",
+      "validFromUtc": "2026-09-11T00:00:00+00:00",
+      "validToUtc": "2027-03-22T23:59:59+00:00",
+      "expiredAtCheckTime": false
+    },
+    {
+      "hostname": "apm-fe.rnote.com",
+      "issuer": "DNSPod DV TLS RSA CA 2025",
+      "subjectName": "*.rnote.com",
+      "protocol": "TLS 1.3",
+      "validFromUtc": "2026-09-11T00:00:00+00:00",
+      "validToUtc": "2027-03-22T23:59:59+00:00",
+      "expiredAtCheckTime": false
+    }
+  ],
+  "browserVersion": "159.0.8154.108",
+  "httpStatus": 200,
+  "finalUrl": "https://www.rednote.com/zh",
+  "title": "rednote（小红书）- 全球生活方式社区",
+  "publicCardCount": 28,
+  "xiaohongshuHosts": [
+    "pages.xiaohongshu.com"
+  ],
+  "certificateFailures": [],
+  "limitations": "This computer and browser may have different trust stores, DNS, clocks, and network paths from the TV. Absence of a failure here does not rule out the TV issue. Query strings and fragments were omitted from all stored request/redirect URLs.",
+  "pathSampleRun": {
+    "checkedAtUtc": "2026-12-20T10:02:52.870623+00:00",
+    "tlsVerification": "Default; no certificate overrides",
+    "urlPolicy": "Query strings and fragments omitted; no request bodies or headers collected",
+    "httpStatus": 200,
+    "hostPathSamples": {
+      "apm-fe.rnote.com": [
+        {
+          "url": "https://apm-fe.rnote.com/api/data",
+          "resourceType": "fetch"
+        }
+      ],
+      "as.rednote.com": [
+        {
+          "url": "https://as.rednote.com/api/sec/v1/df",
+          "resourceType": "script"
+        },
+        {
+          "url": "https://as.rednote.com/api/sec/v1/ds",
+          "resourceType": "script"
+        },
+        {
+          "url": "https://as.rednote.com/api/p/pj",
+          "resourceType": "xhr"
+        },
+        {
+          "url": "https://as.rednote.com/api/sec/v1/scripting",
+          "resourceType": "xhr"
+        },
+        {
+          "url": "https://as.rednote.com/api/sec/v1/sbtsource",
+          "resourceType": "xhr"
+        },
+        {
+          "url": "https://as.rednote.com/api/sec/v1/shield/webprofile",
+          "resourceType": "xhr"
+        }
+      ],
+      "fe-picasso-s10.rednotecdn.com": [
+        {
+          "url": "https://fe-picasso-s10.rednotecdn.com/fe-platform-file/104101b831udegmhb2q06chlqrg9000000000018ckkuf4.js",
+          "resourceType": "script"
+        },
+        {
+          "url": "https://fe-picasso-s10.rednotecdn.com/platform/104101l031udehquhiq06chlqrg900000000001asvebiq.png",
+          "resourceType": "xhr"
+        }
+      ],
+      "fe-platform-s10.rednotecdn.com": [
+        {
+          "url": "https://fe-platform-s10.rednotecdn.com/formula-static/xhs-pc-web/public/resource/js/bundler-runtime.196356ef.js",
+          "resourceType": "script"
+        },
+        {
+          "url": "https://fe-platform-s10.rednotecdn.com/formula-static/xhs-pc-web/public/resource/js/vendor-dynamic.3deba7ce.js",
+          "resourceType": "script"
+        },
+        {
+          "url": "https://fe-platform-s10.rednotecdn.com/formula-static/xhs-pc-web/public/resource/js/library-polyfill.73797593.js",
+          "resourceType": "script"
+        },
+        {
+          "url": "https://fe-platform-s10.rednotecdn.com/formula-static/xhs-pc-web/public/resource/js/library-axios.d792bf80.js",
+          "resourceType": "script"
+        },
+        {
+          "url": "https://fe-platform-s10.rednotecdn.com/formula-static/xhs-pc-web/public/resource/js/library-vue.5e511166.js",
+          "resourceType": "script"
+        },
+        {
+          "url": "https://fe-platform-s10.rednotecdn.com/formula-static/xhs-pc-web/public/resource/js/vendor.8b5f395b.js",
+          "resourceType": "script"
+        },
+        {
+          "url": "https://fe-platform-s10.rednotecdn.com/formula-static/xhs-pc-web/public/resource/js/index.38d7b997.js",
+          "resourceType": "script"
+        },
+        {
+          "url": "https://fe-platform-s10.rednotecdn.com/formula-static/xhs-pc-web/public/resource/js/async/8404.2414c417.js",
+          "resourceType": "script"
+        }
+      ],
+      "fe-s10.rednotecdn.com": [
+        {
+          "url": "https://fe-s10.rednotecdn.com/rednotelogo.png",
+          "resourceType": "image"
+        }
+      ],
+      "pages.xiaohongshu.com": [
+        {
+          "url": "https://pages.xiaohongshu.com/data/sem_sdk",
+          "resourceType": "xhr"
+        },
+        {
+          "url": "https://pages.xiaohongshu.com/data/xhs_pc_nps",
+          "resourceType": "xhr"
+        }
+      ],
+      "sns-avatar-qc.rednotecdn.com": [
+        {
+          "url": "https://sns-avatar-qc.rednotecdn.com/avatar/1040g2jo31teparmqm26g5pkt3pfp4ea447msnf8",
+          "resourceType": "image"
+        },
+        {
+          "url": "https://sns-avatar-qc.rednotecdn.com/avatar/1040g2jo31lg0si2m4q104a40u8sheg015ehnbvo",
+          "resourceType": "image"
+        },
+        {
+          "url": "https://sns-avatar-qc.rednotecdn.com/avatar/1040g2jo32605vq0c4g005ng9s6hg875q29cqrjo",
+          "resourceType": "image"
+        },
+        {
+          "url": "https://sns-avatar-qc.rednotecdn.com/avatar/1040g2jo31fu55ck40g5g4a0rubdoev4fuf387l0",
+          "resourceType": "image"
+        },
+        {
+          "url": "https://sns-avatar-qc.rednotecdn.com/avatar/1040g2jo323mcm43o7u1049glokh75al3dq9tct0",
+          "resourceType": "image"
+        },
+        {
+          "url": "https://sns-avatar-qc.rednotecdn.com/avatar/1040g2jo31trdvt3c7e0g5nq4lls0bsjn9ngbghg",
+          "resourceType": "image"
+        },
+        {
+          "url": "https://sns-avatar-qc.rednotecdn.com/avatar/1040g2jo323gd42457a005n5jt625pp5rn8qdieg",
+          "resourceType": "image"
+        },
+        {
+          "url": "https://sns-avatar-qc.rednotecdn.com/avatar/63e0c949905230158dfca7cf.jpg",
+          "resourceType": "image"
+        }
+      ],
+      "sns-web-i10.rednotecdn.com": [
+        {
+          "url": "https://sns-web-i10.rednotecdn.com/202612201802/0425e01980d42974e738b9ab4c780a38/210d680c-422f-eb59-00d5-1145365f6082!nc_n_webp_mw_1",
+          "resourceType": "image"
+        },
+        {
+          "url": "https://sns-web-i10.rednotecdn.com/202612201802/9d64090c0550641d51cbe69d20fd0e58/3b5bb2bb-f967-da43-1484-f483ddfdc9a3!nc_n_webp_mw_1",
+          "resourceType": "image"
+        },
+        {
+          "url": "https://sns-web-i10.rednotecdn.com/202612201802/f6ffbe3f7b62a10b233e05cf39ffa2b7/0a2f54c7-ae47-d684-c28a-1f378e9d3875!nc_n_webp_mw_1",
+          "resourceType": "image"
+        },
+        {
+          "url": "https://sns-web-i10.rednotecdn.com/202612201802/76c04435f9bfc1fc12bd196b2594510b/d526a8cf-9d51-505a-bacf-38dfa277694e!nc_n_webp_mw_1",
+          "resourceType": "image"
+        },
+        {
+          "url": "https://sns-web-i10.rednotecdn.com/202612201802/c839bf9bbe2ff4d1b43f108128daee60/48f76d3a-01b2-ccf3-03b3-a9ca01cbaccf!nc_n_webp_mw_1",
+          "resourceType": "image"
+        },
+        {
+          "url": "https://sns-web-i10.rednotecdn.com/202612201802/7b45329db43eb4c861e4acb6a3f9a89d/4a6fed1b-beb0-543b-7c97-d6578edd9981!nc_n_webp_mw_1",
+          "resourceType": "image"
+        },
+        {
+          "url": "https://sns-web-i10.rednotecdn.com/202612201802/aed38a6f2933aea9fd0afef0016a97db/notes_pre_post/1040g3k0323qdkgh87u005n5jt625pp5rmcg6ms8!nc_n_webp_mw_1",
+          "resourceType": "image"
+        },
+        {
+          "url": "https://sns-web-i10.rednotecdn.com/202612201802/34bd06bc0d28958f317873fda68c5359/e8c0ca1a-e16f-ff55-27fd-fb0d24eeef59!nc_n_webp_mw_1",
+          "resourceType": "image"
+        }
+      ],
+      "t2.rnote.com": [
+        {
+          "url": "https://t2.rnote.com/api/v2/collect",
+          "resourceType": "xhr"
+        }
+      ],
+      "webapi.rednote.com": [
+        {
+          "url": "https://webapi.rednote.com/api/redcaptcha/v2/getconfig",
+          "resourceType": "xhr"
+        },
+        {
+          "url": "https://webapi.rednote.com/api/sns/web/v2/user/me",
+          "resourceType": "xhr"
+        },
+        {
+          "url": "https://webapi.rednote.com/api/sns/web/v1/system/config",
+          "resourceType": "xhr"
+        },
+        {
+          "url": "https://webapi.rednote.com/api/sns/web/v1/zones",
+          "resourceType": "xhr"
+        },
+        {
+          "url": "https://webapi.rednote.com/api/im/redmoji/version",
+          "resourceType": "xhr"
+        },
+        {
+          "url": "https://webapi.rednote.com/api/sns/web/v1/login/activate",
+          "resourceType": "xhr"
+        },
+        {
+          "url": "https://webapi.rednote.com/api/im/redmoji/detail",
+          "resourceType": "xhr"
+        },
+        {
+          "url": "https://webapi.rednote.com/api/redtrust/cookie/report_runtime_event",
+          "resourceType": "fetch"
+        }
+      ],
+      "www.rednote.com": [
+        {
+          "url": "https://www.rednote.com/zh",
+          "resourceType": "document"
+        },
+        {
+          "url": "https://www.rednote.com/api/sns/web/racing_get",
+          "resourceType": "xhr"
+        },
+        {
+          "url": "https://www.rednote.com/api/sns/web/racing_report",
+          "resourceType": "xhr"
+        }
+      ]
+    }
+  }
+}

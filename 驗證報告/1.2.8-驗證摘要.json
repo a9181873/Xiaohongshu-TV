@@ -1,0 +1,68 @@
+{
+ "version": "1.2.8",
+ "versionCode": 12,
+ "builtAt": "2026-12-20T23:49:00.956683+08:00",
+ "apk": {
+  "file": "Xiaohongshu-TV-v1.2.8.apk",
+  "bytes": 94883,
+  "sha256": "89b7de8130dc72ecb057405dd74857a13f6befec41f5175c5672224dcbd57b6b"
+ },
+ "zip": {
+  "file": "Xiaohongshu-TV-v1.2.8.zip",
+  "bytes": 94742,
+  "sha256": "d7a021195aec6c9b781f76c36d4a8abe4689d43ca3e7d5bb44940b340bd916aa"
+ },
+ "doc": {
+  "file": "安裝與遙控器說明.md",
+  "bytes": 20537,
+  "sha256": "edb4267ef36b74390295716eb88fd13014d5cc3e6576ff39624f6703399c56a8"
+ },
+ "signature": {
+  "v1": true,
+  "v2": true,
+  "v3": true,
+  "certificateSha256": "fc9d8e97aeb567b2be9c6b73153853d26fe9734c15b7c801418f6d0fe41d8233",
+  "sameKeyAsPrevious": true
+ },
+ "tests": {
+  "unittest_total": 23,
+  "passed": 23,
+  "breakdown": "1 APK packaging, 12 TV navigation/media DOM, 5 JVM StartupFailure, 5 site-URL rewrite/SSL wiring"
+ },
+ "liveBrowser": {
+  "browser": "159.0.8154.108",
+  "passed": true,
+  "checks": {
+   "home_200": true,
+   "home_cards": true,
+   "focus_after_inject": true,
+   "remote_right_moved_focus": true,
+   "video_opened": true,
+   "video_autoplay_with_sound": true,
+   "ok_paused": true,
+   "ok_resumed_with_sound": true,
+   "menu_muted": true,
+   "menu_unmuted": true,
+   "tv_back_handled": true,
+   "no_www_xiaohongshu_requests": true,
+   "rednote_en_200": true,
+   "rednote_qr_transfer_200": true,
+   "xiaohongshu_explore_redirects_to_rednote_on_pc": true
+  },
+  "evidence": "驗證報告/1.2.8-瀏覽與網域改寫實測.json",
+  "note": "未登入、桌面 Chrome 159、與 App 相同桌面 UA、1920x1080；非 Android TV 真機"
+ },
+ "changes": [
+  "新增 SiteUrls.preferRednote()：主頁面導覽、Intent 啟動網址、http 升級 https 時，將 www.xiaohongshu.com／xiaohongshu.com 改寫為 https://www.rednote.com 並保留路徑、查詢與片段",
+  "不改寫其他子網域（pages.xiaohongshu.com、picasso-static.xiaohongshu.com 等）；SSL 錯誤仍 handler.cancel()，不提供略過憑證選項",
+  "「連線狀態」憑證資訊新增「憑證主體」，簽發者改為優先 CN、空白時顯示 O，便於辨認攔截憑證來源",
+  "說明文件新增「網路限制造成憑證失敗時」段落，並更新安裝、檔案資訊與常見問題"
+ ],
+ "knownIssues": [
+  "DuckDuckGo HTML 搜尋端點（App 內建搜尋）目前回 HTTP 202 驗證挑戰頁、0 筆結果；其他引擎無站內索引",
+  "rednote 首頁仍會向 pages.xiaohongshu.com（統計 XHR）與 picasso-static.xiaohongshu.com（圖示）請求子資源；若這些子網域被攔截，個別圖示可能缺少，主頁面不受影響",
+  "手機版網頁點筆記會被站方風控導向安全限制頁；請維持電視版面",
+  "電視截圖顯示為 v1.2.4～v1.2.6（無 v1.2.7 的「建議：」段落、無「憑證主體」），升級至 v1.2.8 後需回報是否仍出現憑證錯誤與觸發操作"
+ ],
+ "notVerifiedOnRealTv": true
+}

@@ -1,0 +1,72 @@
+>> C:\Users\JY\AppData\Local\Temp\opencode\xhs\tools\build-tools\android-14\aapt2.exe compile --dir res -o C:\Users\JY\Desktop\Xiaohongshu-TV-v1.1\原始碼\build\res.zip
+>> C:\Users\JY\AppData\Local\Temp\opencode\xhs\tools\build-tools\android-14\aapt2.exe link -o C:\Users\JY\Desktop\Xiaohongshu-TV-v1.1\原始碼\build\unsigned.apk -I C:\Users\JY\AppData\Local\Temp\opencode\xhs\tools\platform-34\android-34\android.jar --manifest AndroidManifest.xml --java C:\Users\JY\Desktop\Xiaohongshu-TV-v1.1\原始碼\build\gen -A assets --min-sdk-version 21 --target-sdk-version 34 C:\Users\JY\Desktop\Xiaohongshu-TV-v1.1\原始碼\build\res.zip
+>> C:\Users\JY\AppData\Local\Temp\opencode\xhs\tools\jdk17\jdk17.0.21_1\bin\javac.exe -encoding UTF-8 -source 8 -target 8 -bootclasspath C:\Users\JY\AppData\Local\Temp\opencode\xhs\tools\platform-34\android-34\android.jar -classpath C:\Users\JY\AppData\Local\Temp\opencode\xhs\tools\platform-34\android-34\android.jar -d C:\Users\JY\Desktop\Xiaohongshu-TV-v1.1\原始碼\build\classes C:\Users\JY\Desktop\Xiaohongshu-TV-v1.1\原始碼\build\gen\com\jy\xiaohongshutv\R.java src\com\jy\xiaohongshutv\MainActivity.java
+Note: src\com\jy\xiaohongshutv\MainActivity.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+>> C:\Users\JY\AppData\Local\Temp\opencode\xhs\tools\jdk17\jdk17.0.21_1\bin\jar.exe cf C:\Users\JY\Desktop\Xiaohongshu-TV-v1.1\原始碼\build\classes.jar -C C:\Users\JY\Desktop\Xiaohongshu-TV-v1.1\原始碼\build\classes .
+>> C:\Users\JY\AppData\Local\Temp\opencode\xhs\tools\build-tools\android-14\d8.bat --release --lib C:\Users\JY\AppData\Local\Temp\opencode\xhs\tools\platform-34\android-34\android.jar --min-api 21 --output C:\Users\JY\Desktop\Xiaohongshu-TV-v1.1\原始碼\build\dex C:\Users\JY\Desktop\Xiaohongshu-TV-v1.1\原始碼\build\classes.jar
+classes.dex size: 45332
+>> C:\Users\JY\AppData\Local\Temp\opencode\xhs\tools\build-tools\android-14\zipalign.exe -f -p 4 C:\Users\JY\Desktop\Xiaohongshu-TV-v1.1\原始碼\build\withdex.apk C:\Users\JY\Desktop\Xiaohongshu-TV-v1.1\原始碼\build\aligned.apk
+>> C:\Users\JY\AppData\Local\Temp\opencode\xhs\tools\build-tools\android-14\apksigner.bat sign --ks C:\Users\JY\Desktop\Xiaohongshu-TV-v1.1\原始碼\keystore\xhs-tv-v12.jks --ks-key-alias xhstv --ks-pass pass:*** --key-pass pass:*** --v1-signing-enabled true --v2-signing-enabled true --v3-signing-enabled true --out C:\Users\JY\Desktop\Xiaohongshu-TV-v1.1\Xiaohongshu-TV-v1.2.1.1.apk C:\Users\JY\Desktop\Xiaohongshu-TV-v1.1\原始碼\build\aligned.apk
+>> C:\Users\JY\AppData\Local\Temp\opencode\xhs\tools\build-tools\android-14\zipalign.exe -c -v 4 C:\Users\JY\Desktop\Xiaohongshu-TV-v1.1\Xiaohongshu-TV-v1.2.1.1.apk
+Verifying alignment of C:\Users\JY\Desktop\Xiaohongshu-TV-v1.1\Xiaohongshu-TV-v1.2.1.1.apk (4)...
+      49 AndroidManifest.xml (OK - compressed)
+    1472 res/drawable-nodpi-v4/banner.png (OK)
+   24652 res/drawable-nodpi-v4/ic_launcher.png (OK)
+   45376 resources.arsc (OK)
+   46270 assets/tv.js (OK - compressed)
+   53935 classes.dex (OK - compressed)
+   75594 META-INF/XHSTV.SF (OK - compressed)
+   76095 META-INF/XHSTV.RSA (OK - compressed)
+   77234 META-INF/MANIFEST.MF (OK - compressed)
+Verification succesful
+>> C:\Users\JY\AppData\Local\Temp\opencode\xhs\tools\build-tools\android-14\apksigner.bat verify --verbose --print-certs C:\Users\JY\Desktop\Xiaohongshu-TV-v1.1\Xiaohongshu-TV-v1.2.1.1.apk
+Verifies
+Verified using v1 scheme (JAR signing): true
+Verified using v2 scheme (APK Signature Scheme v2): true
+Verified using v3 scheme (APK Signature Scheme v3): true
+Verified using v3.1 scheme (APK Signature Scheme v3.1): false
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+Signer #1 certificate DN: CN=XHS TV Personal, OU=Personal, O=Personal, L=Taipei, ST=Taipei, C=TW
+Signer #1 certificate SHA-256 digest: fc9d8e97aeb567b2be9c6b73153853d26fe9734c15b7c801418f6d0fe41d8233
+Signer #1 certificate SHA-1 digest: 375f2b941cd9bef9d13f5a3b55203eb9f9b2a529
+Signer #1 certificate MD5 digest: 3578ac51b9fdd271aeeaeca7e15dda9f
+Signer #1 key algorithm: RSA
+Signer #1 key size (bits): 2048
+Signer #1 public key SHA-256 digest: d63a67c549d6c275876df76c1022471ac8d9b18339c96c42cf50be25d5c47f91
+Signer #1 public key SHA-1 digest: 370728268b01e8c21e6f9919904f8580c34c4717
+Signer #1 public key MD5 digest: a5fe4c0f35af27cfcf728b68daf1209d
+>> C:\Users\JY\AppData\Local\Temp\opencode\xhs\tools\build-tools\android-14\aapt2.exe dump badging C:\Users\JY\Desktop\Xiaohongshu-TV-v1.1\Xiaohongshu-TV-v1.2.1.1.apk
+package: name='com.jy.xiaohongshutv' versionCode='5' versionName='1.2.1.1' platformBuildVersionName='14' platformBuildVersionCode='34' compileSdkVersion='34' compileSdkVersionCodename='14'
+sdkVersion:'21'
+targetSdkVersion:'34'
+uses-permission: name='android.permission.INTERNET'
+uses-permission: name='android.permission.ACCESS_NETWORK_STATE'
+application-label:'小紅書 TV'
+application-icon-160:'res/drawable-nodpi-v4/ic_launcher.png'
+application-icon-65535:'res/drawable-nodpi-v4/ic_launcher.png'
+application: label='小紅書 TV' icon='res/drawable-nodpi-v4/ic_launcher.png' banner='res/drawable-nodpi-v4/banner.png'
+launchable-activity: name='com.jy.xiaohongshutv.MainActivity'  label='小紅書 TV' icon=''
+leanback-launchable-activity: name='com.jy.xiaohongshutv.MainActivity'  label='小紅書 TV' icon='' banner='res/drawable-nodpi-v4/banner.png'
+feature-group: label=''
+  uses-feature-not-required: name='android.hardware.touchscreen'
+  uses-feature-not-required: name='android.software.leanback'
+  uses-feature: name='android.hardware.screen.landscape'
+  uses-implied-feature: name='android.hardware.screen.landscape' reason='one or more activities have specified a landscape orientation'
+main
+supports-screens: 'small' 'normal' 'large' 'xlarge'
+supports-any-density: 'true'
+locales: '--_--'
+densities: '160' '65535'
+OUTPUT: C:\Users\JY\Desktop\Xiaohongshu-TV-v1.1\Xiaohongshu-TV-v1.2.1.1.apk 82536 bytes
+   AndroidManifest.xml 4456
+   res/drawable-nodpi-v4/banner.png 23111
+   res/drawable-nodpi-v4/ic_launcher.png 20678
+   resources.arsc 852
+   assets/tv.js 34058
+   classes.dex 45332
+   META-INF/XHSTV.SF 709
+   META-INF/XHSTV.RSA 1391
+   META-INF/MANIFEST.MF 582

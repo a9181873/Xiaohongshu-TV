@@ -1,0 +1,126 @@
+{
+ "checkedAtUtc": "2026-12-20T12:57:00.877199+00:00",
+ "apk": "Xiaohongshu-TV-v1.2.7.apk",
+ "environment": "Fresh desktop Chrome context; TV desktop UA; 1920x1080; not Android TV hardware",
+ "tlsVerification": "Default; ignore_https_errors not enabled",
+ "scope": "Public website only; no login or verification challenge interaction",
+ "stages": [
+  {
+   "url": "https://www.rednote.com/zh",
+   "cards": 28,
+   "focus": "cover mask ld __tv-focus",
+   "focusHref": "/zh/discovery/item/61e90cc3000000000102d213",
+   "video": null,
+   "stage": "home_with_tv_script"
+  },
+  {
+   "url": "https://www.rednote.com/zh",
+   "cards": 28,
+   "focus": "cover mask ld __tv-focus",
+   "focusHref": "/zh/discovery/item/690083fd000000000401182f",
+   "video": null,
+   "stage": "remote_right"
+  },
+  {
+   "url": "https://www.rednote.com/zh/discovery/item/68fc6ba5000000000300ce55",
+   "cards": 28,
+   "focus": "__tv-focus",
+   "focusHref": null,
+   "video": {
+    "muted": false,
+    "volume": 1,
+    "paused": false,
+    "t": 2.17,
+    "ready": 4,
+    "audio": 18402
+   },
+   "stage": "video_note_after_open"
+  },
+  {
+   "url": "https://www.rednote.com/zh/discovery/item/68fc6ba5000000000300ce55",
+   "cards": 28,
+   "focus": "__tv-focus",
+   "focusHref": null,
+   "video": {
+    "muted": false,
+    "volume": 1,
+    "paused": true,
+    "t": 2.17,
+    "ready": 4,
+    "audio": 18402
+   },
+   "stage": "ok_pause"
+  },
+  {
+   "url": "https://www.rednote.com/zh/discovery/item/68fc6ba5000000000300ce55",
+   "cards": 28,
+   "focus": "__tv-focus",
+   "focusHref": null,
+   "video": {
+    "muted": false,
+    "volume": 1,
+    "paused": false,
+    "t": 3.67,
+    "ready": 4,
+    "audio": 29003
+   },
+   "stage": "ok_resume"
+  },
+  {
+   "url": "https://www.rednote.com/zh/discovery/item/68fc6ba5000000000300ce55",
+   "cards": 28,
+   "focus": "__tv-focus",
+   "focusHref": null,
+   "video": {
+    "muted": true,
+    "volume": 1,
+    "paused": false,
+    "t": 4.07,
+    "ready": 4,
+    "audio": 32374
+   },
+   "stage": "menu_sound_off"
+  },
+  {
+   "url": "https://www.rednote.com/zh/discovery/item/68fc6ba5000000000300ce55",
+   "cards": 28,
+   "focus": "__tv-focus",
+   "focusHref": null,
+   "video": {
+    "muted": false,
+    "volume": 1,
+    "paused": false,
+    "t": 4.51,
+    "ready": 4,
+    "audio": 35078
+   },
+   "stage": "menu_sound_on"
+  },
+  {
+   "url": "https://www.rednote.com/zh",
+   "cards": 28,
+   "focus": "cover mask ld __tv-focus",
+   "focusHref": "/zh/discovery/item/61e90cc3000000000102d213",
+   "video": null,
+   "stage": "tv_back"
+  }
+ ],
+ "browserVersion": "159.0.8154.108",
+ "homeHttpStatus": 200,
+ "pickedVideoNote": "/zh/discovery/item/68fc6ba5000000000300ce55",
+ "tvBackHandled": true,
+ "checks": {
+  "home_200": true,
+  "home_cards": true,
+  "focus_after_inject": true,
+  "remote_right_moved_focus": true,
+  "video_opened": true,
+  "video_autoplay_with_sound": true,
+  "ok_paused": true,
+  "ok_resumed_with_sound": true,
+  "menu_muted": true,
+  "menu_unmuted": true,
+  "tv_back_handled": true
+ },
+ "passed": true
+}

@@ -1,0 +1,36 @@
+{
+  "checkedAtUtc": "2026-12-20T10:52:03.282941+00:00",
+  "apk": "Xiaohongshu-TV-v1.2.5.apk",
+  "apkBytes": 90728,
+  "apkSha256": "2796eb0d597a3ea3a08a36b9bf24423e49e87e8e2cdf2aa66678afff75ac1cbf",
+  "versionName": "1.2.5",
+  "versionCode": 9,
+  "package": "com.jy.xiaohongshutv",
+  "checks": {
+    "build": "passed",
+    "zipalign4": "passed",
+    "signatureV1V2V3": "passed",
+    "testsPassed": 13,
+    "testScopes": {
+      "apkPackaging": 1,
+      "browserDOM": 7,
+      "jvmFormatting": 5
+    },
+    "artifactSourceMatch": "passed"
+  },
+  "defaultMode": "Official mobile website, existing SmartTV Mobile UA; one-time preference migration",
+  "remoteControls": "D-pad/OK/back; mobile note video focus; login-modal priority",
+  "security": "Default TLS verification retained; failed certificate connections still cancelled; no phone native App API emulation",
+  "liveEvidence": [
+    "mobile-web-comparison.json",
+    "1.2.5-手機網頁實測.json"
+  ],
+  "liveResult": "Mobile home 200, 10 cards, right/left focus navigation, zero pages.xiaohongshu.com requests. Earlier mobile comparison opened a public video note; latest selected note showed website safety restriction and check stopped.",
+  "limitations": [
+    "Not a native iOS/Android App",
+    "No TV hardware test",
+    "Website note access/login/verification requirements still apply"
+  ],
+  "zip": "Xiaohongshu-TV-v1.2.5.zip",
+  "zipBytes": 90342
+}

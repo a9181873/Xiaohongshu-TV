@@ -1,0 +1,25 @@
+{
+  "checkedAtUtc": "2026-12-20T07:55:55.317322+00:00",
+  "apk": "Xiaohongshu-TV-v1.2.3.apk",
+  "apkBytes": 86632,
+  "apkSha256": "2b76e8f015d173386bc3f12a8d5fb23d25e0dceb7ccdadbe9965243a7cff4cd6",
+  "package": "com.jy.xiaohongshutv",
+  "versionName": "1.2.3",
+  "versionCode": 7,
+  "homeUrl": "https://www.rednote.com/zh",
+  "loginUrl": "https://www.rednote.com/zh/login",
+  "checks": {
+    "build": "passed",
+    "zipalign4": "passed",
+    "signatureV1V2V3": "passed",
+    "unitTests": 10,
+    "actualDexEntryUrls": "passed",
+    "zipIntegrity": "passed"
+  },
+  "signatureCertificateSha256": "fc9d8e97aeb567b2be9c6b73153853d26fe9734c15b7c801418f6d0fe41d8233",
+  "liveCheck": "rednote-zh-entry-check.json",
+  "security": "TLS verification retained. onReceivedSslError still calls handler.cancel(). No trust-store or network configuration changes.",
+  "limitations": "No Android TV hardware test; prior TLS failure root cause unconfirmed.",
+  "zip": "Xiaohongshu-TV-v1.2.3.zip",
+  "zipBytes": 88461
+}

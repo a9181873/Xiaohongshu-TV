@@ -1,0 +1,71 @@
+{
+  "checkedAtUtc": "2026-12-20T12:58:53.136327+00:00",
+  "environment": "Fresh desktop Chrome context, 1920x1080; not Android TV hardware",
+  "savedLoginLoaded": false,
+  "stages": [
+    {
+      "stage": "guest_home_before_tv_script",
+      "url": "https://www.rednote.com/zh",
+      "title": "rednote（小红书）- 全球生活方式社区",
+      "cards": 28,
+      "noteVisible": false,
+      "visibleLoginModals": 0,
+      "videos": 0,
+      "focusCount": 0,
+      "textPreview": "发现 精选 发布 通知 更多 登录 用户协议 隐私政策 隐私偏好 执法请求指南 © 2026 rednote 下载小红书 A p p 推荐 穿搭 美食 彩妆 影视 KPOP 职场 情感 家居 游戏 旅行 健身 视频 下载小红书 灯光落下来的一瞬 战个地儿 4.7万 City 不walk🏃🏼‍♀️ 沈月 2万 vlog*上海出差拍摄🧾丝芙兰Shoppin"
+    },
+    {
+      "stage": "guest_home_with_tv_script",
+      "url": "https://www.rednote.com/zh",
+      "title": "rednote（小红书）- 全球生活方式社区",
+      "cards": 28,
+      "noteVisible": false,
+      "visibleLoginModals": 0,
+      "videos": 0,
+      "focusCount": 1,
+      "textPreview": "发现 精选 发布 通知 更多 登录 用户协议 隐私政策 隐私偏好 执法请求指南 © 2026 rednote 下载小红书 A p p 推荐 穿搭 美食 彩妆 影视 KPOP 职场 情感 家居 游戏 旅行 健身 视频 下载小红书 灯光落下来的一瞬 战个地儿 4.7万 City 不walk🏃🏼‍♀️ 沈月 2万 vlog*上海出差拍摄🧾丝芙兰Shoppin"
+    },
+    {
+      "stage": "guest_first_note",
+      "url": "https://www.rednote.com/zh/discovery/item/6adc402d0000000024035934",
+      "title": "灯光落下来的一瞬 - 小红书",
+      "cards": 28,
+      "noteVisible": true,
+      "visibleLoginModals": 0,
+      "videos": 1,
+      "focusCount": 1,
+      "textPreview": "发现 精选 发布 通知 更多 登录 用户协议 隐私政策 隐私偏好 执法请求指南 © 2026 rednote 下载小红书 A p p 推荐 穿搭 美食 彩妆 影视 KPOP 职场 情感 家居 游戏 旅行 健身 视频 下载小红书 灯光落下来的一瞬 战个地儿 4.7万 City 不walk🏃🏼‍♀️ 沈月 2万 vlog*上海出差拍摄🧾丝芙兰Shoppin"
+    },
+    {
+      "stage": "guest_sample_video_note",
+      "url": "https://www.rednote.com/discovery/item/697429b3000000001a03403c",
+      "title": "*✰Welcome to the show ✰* - rednote",
+      "cards": 28,
+      "noteVisible": true,
+      "visibleLoginModals": 1,
+      "videos": 1,
+      "focusCount": 0,
+      "textPreview": "登入 透過 Google 帳號登入 透過 Apple 帳號登入 透過手機號碼或 QR 碼登入 我已閱讀並同意《使用者協議》和《隱私權政策》 探索 精選 發布 通知 更多 登入 使用者協議 隱私權政策 隱私偏好 執法指引 © 2026 rednote 下載小紅書 A p p 推薦 穿搭 美食 彩妝 影視 KPOP 職場 情感 家居 遊戲 旅行 健身 影片 *✰"
+    }
+  ],
+  "browserVersion": "159.0.8154.108",
+  "httpStatus": 200,
+  "videoPlayRequest": "accepted",
+  "videoState": {
+    "paused": false,
+    "currentTime": 3.445232,
+    "readyState": 4,
+    "error": null
+  },
+  "tvBackHandled": true,
+  "sampleVideoPlayRequest": "accepted",
+  "sampleVideoState": {
+    "paused": false,
+    "currentTime": 1.7417,
+    "readyState": 4,
+    "error": null,
+    "volume": 1,
+    "muted": false
+  },
+  "limitation": "Observed public content only. Availability varies by region, network, post and site login requirements; no login or access controls bypassed."
+}

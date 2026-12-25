@@ -1,0 +1,19 @@
+# 簽章私鑰與密碼（請勿上傳至 GitHub 或公開處）
+原始碼/keystore/
+*.jks
+*.keystore
+*.p12
+*.pass
+*.idsig
+
+# 編譯與測試暫存檔
+原始碼/build/
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+Thumbs.db
+
+# 舊版封存與大型截圖
+舊版封存/
+驗證報告/*.png

@@ -1,0 +1,622 @@
+{
+  "checkedAtUtc": "2026-12-20T10:18:44.336178+00:00",
+  "environment": "Fresh desktop Chrome contexts; TV viewport 1920x1080 in every case; locale zh-TW; only UA changes; no Android TV hardware or mobile App",
+  "tlsVerification": "default; ignore_https_errors not set; no certificate overrides",
+  "scope": "Public website only; no login or state-changing interaction; initial focus __tvClick opens one public note",
+  "urlPrivacy": "Queries and fragments removed from saved URLs; no cookies or request headers saved",
+  "results": [
+    {
+      "label": "desktop",
+      "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+      "requestedUrl": "https://www.rednote.com/zh",
+      "httpStatus": 200,
+      "homeBeforeScript": {
+        "url": "https://www.rednote.com/zh",
+        "title": "rednote（小红书）- 全球生活方式社区",
+        "cards": 28,
+        "visibleCards": 15,
+        "noteContainers": [],
+        "videos": 0,
+        "tvInstalled": false,
+        "tvClickAvailable": false,
+        "focus": [],
+        "pageTextPreview": "发现 精选 发布 通知 更多 登录 用户协议 隐私政策 隐私偏好 执法请求指南 © 2026 rednote 下载小红书 A p p 推荐 穿搭 美食 彩妆 影视 KPOP 职场 情感 家居 游戏 旅行 健身 视频 下载小红书 人生要一直像走向王俊凯内场第一排这样平坦 bolon0806 2.5万 海外化妆师私藏｜轻松get白女老钱感卷发 化妆师Mavis 5025 感觉是苏州十全街top好吃的二人食！！！ 一杯冰美式 3568 好消息！这次终于…！！ 本田响矢 4608 《怪奇物语》第5季官方言论释出！ 怪奇物语消息站 3113 谁懂这一段有多爽 shadow. 2375 个人总结鼠鼠偷油图"
+      },
+      "homePagesRequests": [
+        {
+          "url": "https://pages.xiaohongshu.com/data/sem_sdk",
+          "resourceTypes": [
+            "xhr"
+          ],
+          "responses": [
+            200
+          ],
+          "failures": [],
+          "count": 1
+        },
+        {
+          "url": "https://pages.xiaohongshu.com/data/xhs_pc_nps",
+          "resourceTypes": [
+            "xhr"
+          ],
+          "responses": [
+            200
+          ],
+          "failures": [],
+          "count": 1
+        }
+      ],
+      "homeAfterScript": {
+        "url": "https://www.rednote.com/zh",
+        "title": "rednote（小红书）- 全球生活方式社区",
+        "cards": 28,
+        "visibleCards": 15,
+        "noteContainers": [],
+        "videos": 0,
+        "tvInstalled": true,
+        "tvClickAvailable": true,
+        "focus": [
+          {
+            "tag": "A",
+            "href": "/zh/discovery/item/6a5b3e44000000001c00dffe",
+            "className": "cover mask ld __tv-focus"
+          }
+        ],
+        "pageTextPreview": "发现 精选 发布 通知 更多 登录 用户协议 隐私政策 隐私偏好 执法请求指南 © 2026 rednote 下载小红书 A p p 推荐 穿搭 美食 彩妆 影视 KPOP 职场 情感 家居 游戏 旅行 健身 视频 下载小红书 人生要一直像走向王俊凯内场第一排这样平坦 bolon0806 2.5万 海外化妆师私藏｜轻松get白女老钱感卷发 化妆师Mavis 5025 感觉是苏州十全街top好吃的二人食！！！ 一杯冰美式 3568 好消息！这次终于…！！ 本田响矢 4608 《怪奇物语》第5季官方言论释出！ 怪奇物语消息站 3113 谁懂这一段有多爽 shadow. 2375 个人总结鼠鼠偷油图"
+      },
+      "afterTvClick": {
+        "url": "https://www.rednote.com/zh/discovery/item/6a5b3e44000000001c00dffe",
+        "title": "人生要一直像走向王俊凯内场第一排这样平坦 - 小红书",
+        "cards": 28,
+        "visibleCards": 15,
+        "noteContainers": [
+          {
+            "className": "note-detail-mask",
+            "width": 1920,
+            "height": 1080
+          },
+          {
+            "className": "note-scroller",
+            "width": 440,
+            "height": 854
+          }
+        ],
+        "videos": 1,
+        "tvInstalled": true,
+        "tvClickAvailable": true,
+        "focus": [
+          {
+            "tag": "VIDEO",
+            "href": null,
+            "className": "__tv-focus"
+          }
+        ],
+        "pageTextPreview": "发现 精选 发布 通知 更多 登录 用户协议 隐私政策 隐私偏好 执法请求指南 © 2026 rednote 下载小红书 A p p 推荐 穿搭 美食 彩妆 影视 KPOP 职场 情感 家居 游戏 旅行 健身 视频 下载小红书 人生要一直像走向王俊凯内场第一排这样平坦 bolon0806 2.5万 海外化妆师私藏｜轻松get白女老钱感卷发 化妆师Mavis 5025 感觉是苏州十全街top好吃的二人食！！！ 一杯冰美式 3568 好消息！这次终于…！！ 本田响矢 4608 《怪奇物语》第5季官方言论释出！ 怪奇物语消息站 3113 谁懂这一段有多爽 shadow. 2375 个人总结鼠鼠偷油图"
+      },
+      "tvClickOpenedNote": true,
+      "tvClickChangedUrl": true,
+      "finalUrl": "https://www.rednote.com/zh/discovery/item/6a5b3e44000000001c00dffe",
+      "requestedHosts": {
+        "": 1,
+        "apm-fe.rnote.com": 26,
+        "as.rednote.com": 9,
+        "fe-picasso-s10.rednotecdn.com": 4,
+        "fe-platform-s10.rednotecdn.com": 50,
+        "fe-s10.rednotecdn.com": 1,
+        "pages.xiaohongshu.com": 2,
+        "picasso-static.xiaohongshu.com": 6,
+        "sns-avatar-qc.rednotecdn.com": 71,
+        "sns-v14.rednotecdn.com": 3,
+        "sns-web-i10.rednotecdn.com": 56,
+        "t2.rnote.com": 35,
+        "webapi.rednote.com": 22,
+        "www.rednote.com": 3
+      },
+      "pagesXiaohongshuRequested": true,
+      "pagesRequests": [
+        {
+          "url": "https://pages.xiaohongshu.com/data/sem_sdk",
+          "resourceTypes": [
+            "xhr"
+          ],
+          "responses": [
+            200
+          ],
+          "failures": [],
+          "count": 1
+        },
+        {
+          "url": "https://pages.xiaohongshu.com/data/xhs_pc_nps",
+          "resourceTypes": [
+            "xhr"
+          ],
+          "responses": [
+            200
+          ],
+          "failures": [],
+          "count": 1
+        }
+      ],
+      "failedRequests": [],
+      "pageErrorCount": 0
+    },
+    {
+      "label": "existing_smarttv_mobile",
+      "userAgent": "Mozilla/5.0 (Linux; Android 13; SmartTV) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+      "requestedUrl": "https://www.rednote.com/zh",
+      "httpStatus": 200,
+      "homeBeforeScript": {
+        "url": "https://www.rednote.com/zh",
+        "title": "rednote（小红书）- 全球生活方式社区",
+        "cards": 0,
+        "visibleCards": 0,
+        "noteContainers": [],
+        "videos": 0,
+        "tvInstalled": false,
+        "tvClickAvailable": false,
+        "focus": [],
+        "pageTextPreview": "推荐 穿搭 美食 彩妆 影视 KPOP 职场 情感 家居 游戏 旅行 健身 视频 真的会越化越好看！！！鼻影 一亿点儿 真的会越化越好看！！！鼻影 丁程鑫说开推男团太高了！显得自己很渺小🤣 搜狐娱乐 丁程鑫说开推男团太高了！显得自己很渺小🤣 牛肠 奉吉봉길이 먹방 牛肠 知更鸟实机用了三转二！ 杳杳喵 知更鸟实机用了三转二！ 小号的化妆包在路上了！ 猫香菜 小号的化妆包在路上了！ 男子遭人追打直奔武警营门 21世纪经济报道 男子遭人追打直奔武警营门 单眼皮化妆思路｜轻松get韩女同款妆容 美妆情报局 单眼皮化妆思路｜轻松get韩女同款妆容 吃一份外酥里嫩的烤火锅丸子～ 米多慢慢吃 吃一份外"
+      },
+      "homePagesRequests": [],
+      "homeAfterScript": {
+        "url": "https://www.rednote.com/zh",
+        "title": "rednote（小红书）- 全球生活方式社区",
+        "cards": 0,
+        "visibleCards": 0,
+        "noteContainers": [],
+        "videos": 0,
+        "tvInstalled": true,
+        "tvClickAvailable": true,
+        "focus": [
+          {
+            "tag": "A",
+            "href": "/zh/discovery/item/68bdad62000000001d02a893",
+            "className": "reds-note-trigger __tv-focus"
+          }
+        ],
+        "pageTextPreview": "推荐 穿搭 美食 彩妆 影视 KPOP 职场 情感 家居 游戏 旅行 健身 视频 真的会越化越好看！！！鼻影 一亿点儿 真的会越化越好看！！！鼻影 丁程鑫说开推男团太高了！显得自己很渺小🤣 搜狐娱乐 丁程鑫说开推男团太高了！显得自己很渺小🤣 牛肠 奉吉봉길이 먹방 牛肠 知更鸟实机用了三转二！ 杳杳喵 知更鸟实机用了三转二！ 小号的化妆包在路上了！ 猫香菜 小号的化妆包在路上了！ 男子遭人追打直奔武警营门 21世纪经济报道 男子遭人追打直奔武警营门 单眼皮化妆思路｜轻松get韩女同款妆容 美妆情报局 单眼皮化妆思路｜轻松get韩女同款妆容 吃一份外酥里嫩的烤火锅丸子～ 米多慢慢吃 吃一份外"
+      },
+      "afterTvClick": {
+        "url": "https://www.rednote.com/zh/discovery/item/68bdad62000000001d02a893",
+        "title": "真的会越化越好看！！！鼻影 - 小红书",
+        "cards": 0,
+        "visibleCards": 0,
+        "noteContainers": [],
+        "videos": 1,
+        "tvInstalled": false,
+        "tvClickAvailable": false,
+        "focus": [],
+        "pageTextPreview": "真的会越化越好看！！！鼻影 一亿点儿 关注 展开 真的会越化越好看！！！鼻影 #鼻子修容#新手修容教程#修容#鼻影#新手化妆#高光修容#让鼻子变得好看 发弹幕 9116 6244 38 38条精选评论 查看更多 不饿吗 我觉得我的修容要是画这么重的话，根本就晕不开 2025-09-09 22 这个手法应该是厚而不重所以好晕开 2025-09-12 展开2条回复 打开小红书查看全部精彩评论 @一亿点儿的热门笔记 查看更多 什么！？他说她很会画眉毛！！ 一亿点儿 什么！？他说她很会画眉毛！！ 秋冬这个唇部状态的含金量还在上升！！ 一亿点儿 秋冬这个唇部状态的含金量还在上升！！ 普通人化妆最有效的一"
+      },
+      "tvClickOpenedNote": true,
+      "tvClickChangedUrl": true,
+      "finalUrl": "https://www.rednote.com/zh/discovery/item/68bdad62000000001d02a893",
+      "requestedHosts": {
+        "": 1,
+        "apm-fe.rnote.com": 10,
+        "as.rednote.com": 9,
+        "fe-picasso-s10.rednotecdn.com": 2,
+        "fe-platform-s10.rednotecdn.com": 23,
+        "fe-s10.rednotecdn.com": 1,
+        "invalid": 16,
+        "sns-avatar-qc.rednotecdn.com": 22,
+        "sns-i11.rednotecdn.com": 10,
+        "sns-v14.rednotecdn.com": 3,
+        "sns-web-i10.rednotecdn.com": 1,
+        "t2.rnote.com": 15,
+        "video_feed": 1,
+        "webapi.rednote.com": 3,
+        "www.rednote.com": 3
+      },
+      "pagesXiaohongshuRequested": false,
+      "pagesRequests": [],
+      "failedRequests": [
+        {
+          "url": "chrome-extension://invalid/",
+          "resourceType": "fetch",
+          "failure": "net::ERR_BLOCKED_BY_CLIENT"
+        },
+        {
+          "url": "chrome-extension://invalid/",
+          "resourceType": "fetch",
+          "failure": "net::ERR_BLOCKED_BY_CLIENT"
+        },
+        {
+          "url": "chrome-extension://invalid/",
+          "resourceType": "fetch",
+          "failure": "net::ERR_BLOCKED_BY_CLIENT"
+        },
+        {
+          "url": "chrome-extension://invalid/",
+          "resourceType": "fetch",
+          "failure": "net::ERR_BLOCKED_BY_CLIENT"
+        },
+        {
+          "url": "chrome-extension://invalid/",
+          "resourceType": "fetch",
+          "failure": "net::ERR_BLOCKED_BY_CLIENT"
+        },
+        {
+          "url": "chrome-extension://invalid/",
+          "resourceType": "fetch",
+          "failure": "net::ERR_BLOCKED_BY_CLIENT"
+        },
+        {
+          "url": "chrome-extension://invalid/",
+          "resourceType": "fetch",
+          "failure": "net::ERR_BLOCKED_BY_CLIENT"
+        },
+        {
+          "url": "chrome-extension://invalid/",
+          "resourceType": "fetch",
+          "failure": "net::ERR_BLOCKED_BY_CLIENT"
+        },
+        {
+          "url": "xhsdiscover://video_feed/68bdad62000000001d02a893",
+          "resourceType": "document",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "chrome-extension://invalid/",
+          "resourceType": "fetch",
+          "failure": "net::ERR_BLOCKED_BY_CLIENT"
+        },
+        {
+          "url": "chrome-extension://invalid/",
+          "resourceType": "fetch",
+          "failure": "net::ERR_BLOCKED_BY_CLIENT"
+        },
+        {
+          "url": "chrome-extension://invalid/",
+          "resourceType": "fetch",
+          "failure": "net::ERR_BLOCKED_BY_CLIENT"
+        },
+        {
+          "url": "chrome-extension://invalid/",
+          "resourceType": "fetch",
+          "failure": "net::ERR_BLOCKED_BY_CLIENT"
+        },
+        {
+          "url": "chrome-extension://invalid/",
+          "resourceType": "fetch",
+          "failure": "net::ERR_BLOCKED_BY_CLIENT"
+        },
+        {
+          "url": "chrome-extension://invalid/",
+          "resourceType": "fetch",
+          "failure": "net::ERR_BLOCKED_BY_CLIENT"
+        },
+        {
+          "url": "chrome-extension://invalid/",
+          "resourceType": "fetch",
+          "failure": "net::ERR_BLOCKED_BY_CLIENT"
+        },
+        {
+          "url": "chrome-extension://invalid/",
+          "resourceType": "fetch",
+          "failure": "net::ERR_BLOCKED_BY_CLIENT"
+        }
+      ],
+      "pageErrorCount": 0
+    },
+    {
+      "label": "standard_android_chrome_mobile",
+      "userAgent": "Mozilla/5.0 (Linux; Android 13; Pixel 7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+      "requestedUrl": "https://www.rednote.com/zh",
+      "httpStatus": 200,
+      "homeBeforeScript": {
+        "url": "https://www.rednote.com/zh",
+        "title": "rednote（小红书）- 全球生活方式社区",
+        "cards": 0,
+        "visibleCards": 0,
+        "noteContainers": [],
+        "videos": 0,
+        "tvInstalled": false,
+        "tvClickAvailable": false,
+        "focus": [],
+        "pageTextPreview": "推荐 穿搭 美食 彩妆 影视 KPOP 职场 情感 家居 游戏 旅行 健身 视频 【官宣】葡萄牙国家队正式入驻小红书啦！ 葡萄牙国家足球队 【官宣】葡萄牙国家队正式入驻小红书啦！ 为什么真实的化妆没人看呢？ 郡主大人👑 为什么真实的化妆没人看呢？ 逆位的牌需要回到正位 圣奥尔加的使徒（授课版） 逆位的牌需要回到正位 只想说 雾里llin 只想说 三亚4天3晚，对自己的行程攻略满意哭😭… 邓邓等等我 三亚4天3晚，对自己的行程攻略满意哭😭… 首尔vlog🇰🇷第8次勇闯小韩的4天3夜游记 cutecuteJOY 首尔vlog🇰🇷第8次勇闯小韩的4天3夜游记 主训同款壁纸！谁还没有换上"
+      },
+      "homePagesRequests": [],
+      "homeAfterScript": {
+        "url": "https://www.rednote.com/zh",
+        "title": "rednote（小红书）- 全球生活方式社区",
+        "cards": 0,
+        "visibleCards": 0,
+        "noteContainers": [],
+        "videos": 0,
+        "tvInstalled": true,
+        "tvClickAvailable": true,
+        "focus": [
+          {
+            "tag": "A",
+            "href": "/zh/discovery/item/6a213d130000000008026a46",
+            "className": "reds-note-trigger __tv-focus"
+          }
+        ],
+        "pageTextPreview": "推荐 穿搭 美食 彩妆 影视 KPOP 职场 情感 家居 游戏 旅行 健身 视频 【官宣】葡萄牙国家队正式入驻小红书啦！ 葡萄牙国家足球队 【官宣】葡萄牙国家队正式入驻小红书啦！ 为什么真实的化妆没人看呢？ 郡主大人👑 为什么真实的化妆没人看呢？ 逆位的牌需要回到正位 圣奥尔加的使徒（授课版） 逆位的牌需要回到正位 只想说 雾里llin 只想说 三亚4天3晚，对自己的行程攻略满意哭😭… 邓邓等等我 三亚4天3晚，对自己的行程攻略满意哭😭… 首尔vlog🇰🇷第8次勇闯小韩的4天3夜游记 cutecuteJOY 首尔vlog🇰🇷第8次勇闯小韩的4天3夜游记 主训同款壁纸！谁还没有换上"
+      },
+      "afterTvClick": {
+        "url": "https://www.rednote.com/website-login/captcha",
+        "title": "安全验证",
+        "cards": 0,
+        "visibleCards": 0,
+        "noteContainers": [],
+        "videos": 0,
+        "tvInstalled": false,
+        "tvClickAvailable": false,
+        "focus": [],
+        "pageTextPreview": "请通过验证 服务器连接异常，请重试 请向右拖动滑块完成上方拼图 刷新 反馈"
+      },
+      "tvClickOpenedNote": false,
+      "tvClickChangedUrl": true,
+      "finalUrl": "https://www.rednote.com/website-login/captcha",
+      "requestedHosts": {
+        "apm-fe.rnote.com": 20,
+        "as.rednote.com": 11,
+        "fe-picasso-s10.rednotecdn.com": 3,
+        "fe-platform-s10.rednotecdn.com": 21,
+        "fe-platform-stat-tx-sg.rednotecdn.com": 9,
+        "invalid": 16,
+        "item": 1,
+        "sns-avatar-qc.rednotecdn.com": 10,
+        "sns-i11.rednotecdn.com": 10,
+        "t2.rnote.com": 15,
+        "webapi.rednote.com": 7,
+        "www.rednote.com": 4
+      },
+      "pagesXiaohongshuRequested": false,
+      "pagesRequests": [],
+      "failedRequests": [
+        {
+          "url": "chrome-extension://invalid/",
+          "resourceType": "fetch",
+          "failure": "net::ERR_BLOCKED_BY_CLIENT"
+        },
+        {
+          "url": "chrome-extension://invalid/",
+          "resourceType": "fetch",
+          "failure": "net::ERR_BLOCKED_BY_CLIENT"
+        },
+        {
+          "url": "chrome-extension://invalid/",
+          "resourceType": "fetch",
+          "failure": "net::ERR_BLOCKED_BY_CLIENT"
+        },
+        {
+          "url": "chrome-extension://invalid/",
+          "resourceType": "fetch",
+          "failure": "net::ERR_BLOCKED_BY_CLIENT"
+        },
+        {
+          "url": "chrome-extension://invalid/",
+          "resourceType": "fetch",
+          "failure": "net::ERR_BLOCKED_BY_CLIENT"
+        },
+        {
+          "url": "chrome-extension://invalid/",
+          "resourceType": "fetch",
+          "failure": "net::ERR_BLOCKED_BY_CLIENT"
+        },
+        {
+          "url": "chrome-extension://invalid/",
+          "resourceType": "fetch",
+          "failure": "net::ERR_BLOCKED_BY_CLIENT"
+        },
+        {
+          "url": "chrome-extension://invalid/",
+          "resourceType": "fetch",
+          "failure": "net::ERR_BLOCKED_BY_CLIENT"
+        },
+        {
+          "url": "xhsdiscover://item/6a213d130000000008026a46",
+          "resourceType": "document",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "https://webapi.rednote.com/api/sns/h5/v1/comment/page",
+          "resourceType": "xhr",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "https://apm-fe.rnote.com/api/data",
+          "resourceType": "fetch",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "https://apm-fe.rnote.com/api/data",
+          "resourceType": "fetch",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "https://apm-fe.rnote.com/api/data",
+          "resourceType": "fetch",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "https://apm-fe.rnote.com/api/data",
+          "resourceType": "fetch",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "chrome-extension://invalid/",
+          "resourceType": "fetch",
+          "failure": "net::ERR_BLOCKED_BY_CLIENT"
+        },
+        {
+          "url": "chrome-extension://invalid/",
+          "resourceType": "fetch",
+          "failure": "net::ERR_BLOCKED_BY_CLIENT"
+        },
+        {
+          "url": "chrome-extension://invalid/",
+          "resourceType": "fetch",
+          "failure": "net::ERR_BLOCKED_BY_CLIENT"
+        },
+        {
+          "url": "chrome-extension://invalid/",
+          "resourceType": "fetch",
+          "failure": "net::ERR_BLOCKED_BY_CLIENT"
+        },
+        {
+          "url": "chrome-extension://invalid/",
+          "resourceType": "fetch",
+          "failure": "net::ERR_BLOCKED_BY_CLIENT"
+        },
+        {
+          "url": "chrome-extension://invalid/",
+          "resourceType": "fetch",
+          "failure": "net::ERR_BLOCKED_BY_CLIENT"
+        },
+        {
+          "url": "chrome-extension://invalid/",
+          "resourceType": "fetch",
+          "failure": "net::ERR_BLOCKED_BY_CLIENT"
+        },
+        {
+          "url": "chrome-extension://invalid/",
+          "resourceType": "fetch",
+          "failure": "net::ERR_BLOCKED_BY_CLIENT"
+        }
+      ],
+      "pageErrorCount": 0
+    }
+  ],
+  "browserVersion": "159.0.8154.108",
+  "followUp": {
+    "checkedAtUtc": "2026-12-20T10:20:11.417219+00:00",
+    "purpose": "Use correct mobile-card selector and verify navigation reinjection; standard-UA challenge was not operated or retried; its follow-up loads only home",
+    "results": [
+      {
+        "label": "existing_smarttv_mobile",
+        "homeCardDefinition": "desktop section.note-item a.cover; mobile a.reds-note-trigger linking to discovery/item; page remains TV-sized",
+        "requestedUrl": "https://www.rednote.com/zh",
+        "httpStatus": 200,
+        "home": {
+          "url": "https://www.rednote.com/zh",
+          "title": "rednote（小红书）- 全球生活方式社区",
+          "desktopCardCount": 0,
+          "mobileCardCount": 9,
+          "publicNoteLinkCount": 9,
+          "tvInstalled": false,
+          "focus": [],
+          "videos": [],
+          "visibleEditableControls": 0
+        },
+        "homeWithScript": {
+          "url": "https://www.rednote.com/zh",
+          "title": "rednote（小红书）- 全球生活方式社区",
+          "desktopCardCount": 0,
+          "mobileCardCount": 9,
+          "publicNoteLinkCount": 9,
+          "tvInstalled": true,
+          "focus": [
+            {
+              "tag": "A",
+              "href": "/zh/discovery/item/69f2b084000000001f006d39",
+              "className": "reds-note-trigger __tv-focus"
+            }
+          ],
+          "videos": [],
+          "visibleEditableControls": 0
+        },
+        "afterMoveRight": {
+          "url": "https://www.rednote.com/zh",
+          "title": "rednote（小红书）- 全球生活方式社区",
+          "desktopCardCount": 0,
+          "mobileCardCount": 9,
+          "publicNoteLinkCount": 9,
+          "tvInstalled": true,
+          "focus": [
+            {
+              "tag": "A",
+              "href": "/zh/discovery/item/6b1bc3dc0000000010034491",
+              "className": "reds-note-trigger __tv-focus"
+            }
+          ],
+          "videos": [],
+          "visibleEditableControls": 0
+        },
+        "afterMoveLeft": {
+          "url": "https://www.rednote.com/zh",
+          "title": "rednote（小红书）- 全球生活方式社区",
+          "desktopCardCount": 0,
+          "mobileCardCount": 9,
+          "publicNoteLinkCount": 9,
+          "tvInstalled": true,
+          "focus": [
+            {
+              "tag": "A",
+              "href": "/zh/discovery/item/69f2b084000000001f006d39",
+              "className": "reds-note-trigger __tv-focus"
+            }
+          ],
+          "videos": [],
+          "visibleEditableControls": 0
+        },
+        "noteBeforeReinject": {
+          "url": "https://www.rednote.com/zh/discovery/item/69f2b084000000001f006d39",
+          "title": "没有拼豆但想玩怎么办？拼豆平替版来啦 - 小红书",
+          "desktopCardCount": 0,
+          "mobileCardCount": 0,
+          "publicNoteLinkCount": 14,
+          "tvInstalled": false,
+          "focus": [],
+          "videos": [
+            {
+              "paused": true,
+              "currentTime": 0.233333,
+              "readyState": 4,
+              "error": null
+            }
+          ],
+          "visibleEditableControls": 0
+        },
+        "noteAfterReinject": {
+          "url": "https://www.rednote.com/zh/discovery/item/69f2b084000000001f006d39",
+          "title": "没有拼豆但想玩怎么办？拼豆平替版来啦 - 小红书",
+          "desktopCardCount": 0,
+          "mobileCardCount": 0,
+          "publicNoteLinkCount": 14,
+          "tvInstalled": true,
+          "focus": [
+            {
+              "tag": "VIDEO",
+              "href": null,
+              "className": "video-shrink absolute-fill long-size-image __tv-focus"
+            }
+          ],
+          "videos": [
+            {
+              "paused": true,
+              "currentTime": 0.233333,
+              "readyState": 4,
+              "error": null
+            }
+          ],
+          "visibleEditableControls": 0
+        },
+        "pagesRequests": [],
+        "finalUrl": "https://www.rednote.com/zh/discovery/item/69f2b084000000001f006d39"
+      },
+      {
+        "label": "standard_android_chrome_mobile",
+        "homeCardDefinition": "desktop section.note-item a.cover; mobile a.reds-note-trigger linking to discovery/item; page remains TV-sized",
+        "requestedUrl": "https://www.rednote.com/zh",
+        "httpStatus": 200,
+        "home": {
+          "url": "https://www.rednote.com/zh",
+          "title": "rednote（小红书）- 全球生活方式社区",
+          "desktopCardCount": 0,
+          "mobileCardCount": 10,
+          "publicNoteLinkCount": 10,
+          "tvInstalled": false,
+          "focus": [],
+          "videos": [],
+          "visibleEditableControls": 0
+        },
+        "pagesRequests": [],
+        "finalUrl": "https://www.rednote.com/zh"
+      }
+    ]
+  }
+}
